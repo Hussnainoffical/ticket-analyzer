@@ -1,0 +1,133 @@
+message,keep,category,priority,sentiment,product
+The registration form gives an error when I enter my phone number.,yes,Bug Report,High,Negative,registration form
+Camera stays black when I try to scan a document.,yes,Bug Report,High,Negative,camera
+"None of our cashiers can log in this morning, please fix it immediately, the shop is full.",yes,Bug Report,Urgent,Negative,
+Your homepage takes ages to load on mobile data.,yes,Bug Report,Medium,Negative,homepage
+The app closes every time I open a photo.,yes,Bug Report,High,Negative,app
+The tracking map is stuck at the warehouse although the driver is already here.,yes,Bug Report,Medium,Negative,tracking map
+I reset my password but the new one isn't accepted.,yes,Bug Report,High,Negative,password
+The weekly report has the same numbers as last week.,yes,Bug Report,Medium,Negative,report
+Upload fails for any file bigger than 2 MB.,yes,Bug Report,High,Negative,upload
+"Minor issue, the logo looks stretched on the login page.",yes,Bug Report,Low,Neutral,logo
+I turned notifications off and still get them.,yes,Bug Report,Medium,Negative,notifications
+Videos won't play since I installed the new version.,yes,Bug Report,High,Negative,video
+I can see invoices from a different company in my account!,yes,Bug Report,Urgent,Negative,
+I tried to book a room four times and every time the page goes back to the start.,yes,Bug Report,High,Negative,booking
+Search shows products that were discontinued years ago.,yes,Bug Report,Medium,Negative,search
+After the update I can't open any of my old chats.,yes,Bug Report,High,Negative,
+The calendar shows my appointment on the wrong day.,yes,Bug Report,Medium,Negative,calendar
+Barcode scanner stopped reading codes yesterday.,yes,Bug Report,High,Negative,barcode scanner
+website down again???,yes,Bug Report,High,Negative,website
+Text is cut off on small phones.,yes,Bug Report,Medium,Negative,text
+All the photos of my wedding are gone from the album after I upgraded!,yes,Bug Report,Urgent,Negative,
+mera otp nahi aa raha,yes,Bug Report,High,Negative,
+Payment page error: something went wrong,yes,Bug Report,High,Negative,payment page
+The app logs the wrong start time for my shift.,yes,Bug Report,Medium,Negative,
+sign up button not responding,yes,Bug Report,High,Negative,sign up
+Please add a weekly view to the calendar.,yes,Feature Request,Medium,Neutral,weekly view
+Love this app! Widgets would be amazing.,yes,Feature Request,Medium,Positive,widgets
+Can you add bank transfer as a payment method?,yes,Feature Request,Medium,Neutral,bank transfer
+A spell check in the editor would help a lot.,yes,Feature Request,Medium,Neutral,spell check
+Could you make the buttons bigger for older people?,yes,Feature Request,Medium,Neutral,
+I would like to export my contacts.,yes,Feature Request,Medium,Neutral,export
+"Still waiting for dark mode, every other app has it by now.",yes,Feature Request,Medium,Negative,dark mode
+It would be useful to save favourites.,yes,Feature Request,Medium,Neutral,favourites
+Is it possible to add a second language to the menu?,yes,Feature Request,Medium,Neutral,
+"Not a priority, but a map on the contact page would be nice.",yes,Feature Request,Low,Neutral,map
+Please support video calls for more than four people.,yes,Feature Request,Medium,Neutral,video calls
+Let me save multiple addresses in my account.,yes,Feature Request,Medium,Neutral,multiple addresses
+Feature idea: remind me when an item is back in stock.,yes,Feature Request,Medium,Neutral,
+Have you thought about a loyalty card?,yes,Feature Request,Medium,Neutral,loyalty card
+"We urgently need an audit report for our accountant, can you add it?",yes,Feature Request,High,Neutral,audit report
+app mein filter ka option dein,yes,Feature Request,Medium,Neutral,
+"Great job so far, would love to see more templates.",yes,Feature Request,Medium,Positive,
+two-step login please,yes,Feature Request,Medium,Neutral,two-step login
+You charged me twice for the same order.,yes,Billing Issue,High,Negative,
+"I want my money back, the course was cancelled.",yes,Billing Issue,High,Negative,
+Why was I charged 30 dollars? I am on the free plan.,yes,Billing Issue,High,Negative,
+Please send me the invoice for August.,yes,Billing Issue,Medium,Neutral,
+How do I change my payment method?,yes,Billing Issue,Medium,Neutral,
+I'd like to cancel my membership at the end of the month.,yes,Billing Issue,Medium,Neutral,
+My refund was promised last week and it is still not here.,yes,Billing Issue,High,Negative,
+The coupon didn't work and I paid the full price.,yes,Billing Issue,High,Negative,
+Can I switch to yearly billing?,yes,Billing Issue,Medium,Neutral,
+I cancelled the order but the amount was not returned to my card.,yes,Billing Issue,High,Negative,
+You took the payment but the ticket never came.,yes,Billing Issue,High,Negative,
+The invoice has the wrong date and our accountant refuses it.,yes,Billing Issue,Medium,Negative,
+"Please stop, my card is charged every hour, that's 9 times already! Urgent!",yes,Billing Issue,Urgent,Negative,
+Do I get a refund if I leave in the first week?,yes,Billing Issue,Medium,Neutral,
+Can you add our tax ID to the invoice?,yes,Billing Issue,Medium,Neutral,
+mujhse do bar paise liye gaye,yes,Billing Issue,High,Negative,
+overcharged,yes,Billing Issue,High,Negative,
+What is the 5 euro service charge on my receipt?,yes,Billing Issue,Medium,Neutral,
+The delivery fee was refunded but not the product.,yes,Billing Issue,High,Negative,
+What time does your store open on Saturday?,yes,General Inquiry,Low,Neutral,
+Do you deliver to Peshawar?,yes,General Inquiry,Low,Neutral,
+How do I update my profile picture?,yes,General Inquiry,Low,Neutral,
+I have been waiting for my order for three weeks.,yes,General Inquiry,Medium,Negative,
+The shoes I received are the wrong size.,yes,General Inquiry,Medium,Negative,
+Your agent was very rude to me on the phone.,yes,General Inquiry,Medium,Negative,
+"Great service and quick delivery, thank you!",yes,General Inquiry,Low,Positive,
+Best app for learning English.,yes,General Inquiry,Low,Positive,
+Thanks for sorting out my problem so fast.,yes,General Inquiry,Low,Positive,
+The quality of this jacket is terrible.,yes,General Inquiry,Medium,Negative,
+Can I return an item I bought online in your shop?,yes,General Inquiry,Low,Neutral,
+Is the blue one available in medium?,yes,General Inquiry,Low,Neutral,
+How can I talk to a real person?,yes,General Inquiry,Low,Neutral,
+I am very happy with the washing machine.,yes,General Inquiry,Low,Positive,
+Nobody answers my emails.,yes,General Inquiry,Medium,Negative,
+The food arrived cold and one dish was missing.,yes,General Inquiry,Medium,Negative,
+Can you tell me more about your premium plan?,yes,General Inquiry,Low,Neutral,
+Do you offer training for new users?,yes,General Inquiry,Low,Neutral,
+super app,yes,General Inquiry,Low,Positive,
+"this is a joke, not a service",yes,General Inquiry,Medium,Negative,
+"The new layout is awful, bring back the old one.",yes,General Inquiry,Medium,Negative,
+How long does shipping to Canada take?,yes,General Inquiry,Low,Neutral,
+What is the minimum order?,yes,General Inquiry,Low,Neutral,
+"My parcel says delivered but I don't have it, can you check order 77120?",yes,General Inquiry,Medium,Neutral,
+The staff at your Lahore branch were very kind.,yes,General Inquiry,Low,Positive,
+Are there any side effects of this cream?,yes,General Inquiry,Low,Neutral,
+product toota hua mila,yes,General Inquiry,Medium,Negative,
+size kaise pata chalega?,yes,General Inquiry,Low,Neutral,
+"You saved my day, thank you so much for the help!",yes,General Inquiry,Low,Positive,
+"I am disappointed, the pictures looked much better.",yes,General Inquiry,Medium,Negative,
+need help choosing a laptop,yes,General Inquiry,Low,Neutral,
+Who do I contact about a lost item?,yes,General Inquiry,Low,Neutral,
+Never again. Two visits and the sink is still blocked.,yes,General Inquiry,Medium,Negative,
+it's okay,yes,General Inquiry,Low,Neutral,
+بہت دیر سے ڈیلیوری ہوئی,yes,General Inquiry,Medium,Negative,
+"Get 80% off on designer bags, today only! http://bags.example.net",no,Spam,,,
+"Congratulations, you are our lucky winner! Call now to claim your car.",no,Spam,,,
+"Earn 1000 dollars per week working from home, no skills needed.",no,Spam,,,
+"Hello, we offer website design and hosting at low prices.",no,Spam,,,
+Your bank account will be blocked. Update your details: http://bank-check.example.org,no,Spam,,,
+"Big summer sale, all dresses 30% off, visit our store today!",no,Spam,,,
+"Get a loan of 5 lakh in 10 minutes, no guarantee needed.",no,Spam,,,
+"Buy Instagram followers, 100% real and active.",no,Spam,,,
+Invest 100 dollars and get 1000 back in a week.,no,Spam,,,
+Join our Telegram group for free trading signals.,no,Spam,,,
+"Weight loss pills, lose 5 kg in a week, order now.",no,Spam,,,
+"New restaurant opening this Friday, free drinks for everyone!",no,Spam,,,
+"Dear friend, I need your help to move 4 million dollars out of my country.",no,Spam,,,
+"Admissions open for spring 2026, apply now and get a scholarship.",no,Spam,,,
+We can get your business on the first page of Google.,no,Spam,,,
+Click here to see who viewed your profile http://viewers.example.com,no,Spam,,,
+"Free delivery on all orders this weekend, shop now.",no,Spam,,,
+"Hi, are you interested in selling your house? We pay cash.",no,Spam,,,
+"Your parcel is held at customs, pay 2 dollars here http://customs-pay.example.net",no,Spam,,,
+Subscribe and win an iPhone!,no,Spam,,,
+Hello there,no,Small Talk,,,
+"hi, how are you today?",no,Small Talk,,,
+Good evening everyone,no,Small Talk,,,
+Thank you very much,no,Small Talk,,,
+ok thank you,no,Small Talk,,,
+Happy Eid!,no,Small Talk,,,
+Have a nice day,no,Small Talk,,,
+"hey, what are you up to?",no,Small Talk,,,
+just a test,no,Small Talk,,,
+bye bye,no,Small Talk,,,
+assalam u alaikum,no,Small Talk,,,
+I hope you are well,no,Small Talk,,,
+nice to meet you all,no,Small Talk,,,
+good night team,no,Small Talk,,,
+what a beautiful day,no,Small Talk,,,

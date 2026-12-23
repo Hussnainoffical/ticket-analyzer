@@ -1,0 +1,1724 @@
+category,priority,sentiment,pattern
+Bug Report,High,Negative,The [{feature}] crashes every time I open it {platform}.
+Bug Report,High,Negative,"[{feature}] keeps crashing {when}, I can't get any work done"
+Bug Report,High,Negative,App crashes as soon as I tap on the [{feature}].
+Bug Report,High,Negative,I can't log in {platform}. It says wrong password but I just reset it.
+Bug Report,High,Negative,Getting a 500 error on the [{feature}] {when}.
+Bug Report,High,Negative,The [{feature}] is completely broken {when}. Nothing loads.
+Bug Report,High,Negative,[{feature}] not working {platform}
+Bug Report,High,Negative,"Your [{feature}] stopped working {when}. I have tried restarting and reinstalling, no luck."
+Bug Report,High,Negative,"Every time I try to use the [{feature}] I get ""Something went wrong, please try again later""."
+Bug Report,High,Negative,The app freezes on the [{feature}] and I have to force close it.
+Bug Report,High,Negative,Blank white screen when I open the [{feature}] {platform}.
+Bug Report,High,Negative,I filled in everything and when I pressed submit the [{feature}] just threw an error.
+Bug Report,High,Negative,[{feature}] is down. Error code {code}.
+Bug Report,High,Negative,"Can't upload any files, the [{feature}] gets stuck at 99%."
+Bug Report,High,Negative,The verification code never arrives so I am locked out of my account.
+Bug Report,High,Negative,Since the last update the app won't even open {platform}.
+Bug Report,High,Negative,The [{feature}] logs me out every two minutes. Impossible to use.
+Bug Report,High,Negative,When I click pay the [{feature}] spins forever and the order is never placed.
+Bug Report,High,Negative,i have tried 5 times and the [{feature}] still gives me error {code}
+Bug Report,High,Negative,Nothing happens when I press the button on the [{feature}].
+Bug Report,High,Negative,"The [{feature}] broke after your last update. Whatever you changed, please change it back."
+Bug Report,High,Negative,"Tried Chrome, Firefox and Edge. The [{feature}] doesn't load on any of them."
+Bug Report,High,Negative,my [{feature}] wont open
+Bug Report,High,Negative,[{feature}] broken again
+Bug Report,High,Negative,"It won't let me reset my password, the link says expired the second I open it."
+Bug Report,High,Negative,I keep getting kicked out of the [{feature}] in the middle of what I'm doing.
+Bug Report,High,Negative,this is the third time I'm reporting that the [{feature}] doesn't work. Is anyone reading these?
+Bug Report,High,Negative,The order button is greyed out on the [{feature}] even though my cart is full.
+Bug Report,High,Negative,"Your app says no internet connection but my wifi is fine, everything else works."
+Bug Report,High,Negative,Can't add anything to my basket. The [{feature}] just ignores the click.
+Bug Report,High,Negative,"The [{feature}] says ""session expired"" every time I try to save."
+Bug Report,High,Negative,Installed the update and now the [{feature}] is gone completely.
+Bug Report,High,Negative,error {code} when saving in [{feature}]
+Bug Report,High,Negative,I'm trying to use the [{feature}] but it keeps loading forever. I've cleared my cache and switched browsers. What else can I do?
+Bug Report,High,Negative,The [QR code scanner] does not recognise any code {platform}.
+Bug Report,High,Negative,The [{feature}] deletes my draft whenever I switch tabs.
+Bug Report,High,Negative,"We are unable to access the [{feature}] from our office network, everyone gets a timeout."
+Bug Report,High,Negative,The call drops after 30 seconds whenever I use the [{feature}].
+Bug Report,High,Negative,not working
+Bug Report,High,Negative,it doesn't work
+Bug Report,High,Negative,app crashed
+Bug Report,High,Negative,login error {code}
+Bug Report,High,Negative,I press Save on the [{feature}] and it fails without any message.
+Bug Report,High,Negative,Why does the [{feature}] keep failing? This is the only reason I use your app.
+Bug Report,High,Negative,"My [{feature}] shows ""access denied"" {when} although I'm the owner."
+Bug Report,High,Negative,The installer fails halfway {platform} with code {code}.
+Bug Report,High,Negative,"Half of our users can't open the [{feature}], the other half see an endless spinner."
+Bug Report,High,Negative,The [{feature}] hangs whenever I attach a photo.
+Bug Report,High,Negative,I love the app but the [{feature}] crashes constantly.
+Bug Report,Medium,Negative,"The [{feature}] is really slow {when}, takes almost a minute to load."
+Bug Report,Medium,Negative,[{feature}] shows the wrong date {platform}.
+Bug Report,Medium,Negative,The numbers on the [{feature}] do not match what I exported.
+Bug Report,Medium,Negative,Search on the [{feature}] returns items that have nothing to do with what I typed.
+Bug Report,Medium,Negative,I get duplicate notifications from the [{feature}] for every single message.
+Bug Report,Medium,Negative,The [{feature}] doesn't save my changes unless I refresh twice.
+Bug Report,Medium,Negative,Images on the [{feature}] come out blurry {platform}.
+Bug Report,Medium,Negative,The filter on the [{feature}] resets every time I go back.
+Bug Report,Medium,Negative,The [{feature}] works on my laptop but not {platform}.
+Bug Report,Medium,Negative,"[{feature}] is glitchy {when}. Sometimes it works, sometimes it doesn't."
+Bug Report,Medium,Negative,Sound cuts out in the [{feature}] after a few seconds.
+Bug Report,Medium,Negative,The [{feature}] drains my battery like crazy {when}.
+Bug Report,Medium,Negative,"The pin on the [{feature}] is in the wrong place, the driver went to another street."
+Bug Report,Medium,Negative,The link in the confirmation email goes to a page that says not found.
+Bug Report,Medium,Negative,The keyboard covers the text box on the [{feature}] so I can't see what I am typing.
+Bug Report,Medium,Negative,The [{feature}] keeps switching back to English even though I set it to Arabic.
+Bug Report,Medium,Negative,"Dates in the exported file are in the wrong order, day and month are swapped."
+Bug Report,Medium,Negative,When I sort the [{feature}] by price the order is wrong.
+Bug Report,Medium,Negative,"Emails from the [{feature}] arrive without any text, just a blank message."
+Bug Report,Medium,Negative,Found a bug: the [{feature}] shows yesterday's data until I clear the cache.
+Bug Report,Medium,Negative,The [{feature}] takes forever to load and then times out half the time.
+Bug Report,Medium,Negative,Autofill puts my phone number in the email field on the [{feature}].
+Bug Report,Medium,Negative,Scrolling on the [{feature}] is super laggy {platform}.
+Bug Report,Medium,Negative,I changed my address but the [{feature}] still shows the old one.
+Bug Report,Medium,Negative,"My [{feature}] is stuck on ""processing"" {when}."
+Bug Report,Medium,Negative,The unread badge never goes away even when I have read everything in the [{feature}].
+Bug Report,Medium,Negative,"The timezone is wrong in the [{feature}], all my meetings show up two hours late."
+Bug Report,Medium,Negative,Video quality drops to something unwatchable in the [{feature}] {when}.
+Bug Report,Medium,Negative,"I am not receiving any emails from the [{feature}], checked my junk folder too."
+Bug Report,Medium,Negative,After the redesign the [{feature}] no longer remembers my preferences.
+Bug Report,Medium,Negative,"The [{feature}] adds the tax twice, looks like a calculation error."
+Bug Report,Medium,Negative,Bluetooth keeps disconnecting from the app {when}.
+Bug Report,Medium,Negative,Weird behaviour in the [{feature}]: if I select two items it only deletes one.
+Bug Report,Medium,Negative,Charts on the [{feature}] are empty although there is data for this month.
+Bug Report,Medium,Negative,The language setting on the [{feature}] changes only half of the page.
+Bug Report,Medium,Negative,The promo code field on the [{feature}] says invalid for a code you emailed me this morning.
+Bug Report,Medium,Negative,Tapping back on the [{feature}] throws away everything I typed.
+Bug Report,Medium,Neutral,"Steps to reproduce: open the [{feature}], click edit, change the name, press save. The old name comes back."
+Bug Report,Medium,Neutral,Reporting an issue with the [{feature}] {platform}: the second page shows the same results as the first.
+Bug Report,Medium,Neutral,The [{feature}] returns a 404 for some users. Happy to share logs if that helps.
+Bug Report,Medium,Neutral,Possible bug: the [{feature}] accepts an end date that is before the start date.
+Bug Report,Low,Neutral,"Small typo on the [{feature}], it says ""recieve"" instead of ""receive""."
+Bug Report,Low,Neutral,"Not urgent, but the icon on the [{feature}] is slightly cut off {platform}."
+Bug Report,Low,Neutral,Minor thing: the text on the [{feature}] overlaps the logo on small screens.
+Bug Report,Low,Neutral,"The button colour on the [{feature}] is hard to read, just letting you know."
+Bug Report,Low,Neutral,FYI the copyright year at the bottom of the [{feature}] is still last year.
+Bug Report,Low,Neutral,"Tiny cosmetic glitch, the [{feature}] title is misspelled. No rush."
+Bug Report,Urgent,Negative,URGENT: the [{feature}] is down for our whole team {when}. We are losing customers.
+Bug Report,Urgent,Negative,The [{feature}] crashes every time I click pay. Please fix this ASAP!
+Bug Report,Urgent,Negative,"Customers can't complete payment, the [{feature}] fails for everyone. Need this fixed immediately."
+Bug Report,Urgent,Negative,Our entire office is locked out of the [{feature}]. This is an emergency.
+Bug Report,Urgent,Negative,I can see another customer's orders in my [{feature}]. This is a serious privacy problem.
+Bug Report,Urgent,Negative,"Someone hacked my account and changed the email address, please help right now."
+Bug Report,Urgent,Negative,All my projects vanished from the [{feature}] {when}. I need them back today.
+Bug Report,Urgent,Negative,"Production is down, the [{feature}] returns {code} on every request. Please respond asap."
+Bug Report,Urgent,Negative,the [{feature}] isn't working and i have a presentation in one hour please fix it immediately
+Bug Report,Urgent,Negative,After the update all my saved data is gone from the [{feature}]. Everything. Deleted.
+Bug Report,High,Negative,"[{feature}] kaam nahi kar raha {when_ur}, please check karein"
+Bug Report,High,Negative,app bar bar crash ho rahi hai jab bhi [{feature}] kholta hoon
+Bug Report,High,Negative,"login nahi ho raha, password sahi hai phir bhi error aa raha hai"
+Bug Report,High,Negative,update ke baad se app khul hi nahi rahi
+Bug Report,High,Negative,[{feature}] open karte hi app band ho jati hai
+Bug Report,Medium,Negative,[{feature}] bohat slow chal raha hai {when_ur}
+Bug Report,Urgent,Negative,"[{feature}] bilkul band hai aur mujhe abhi order karna hai, jaldi theek karein"
+Bug Report,High,Negative,ایپ بار بار بند ہو جاتی ہے، براہ کرم ٹھیک کریں
+Bug Report,High,Negative,لاگ ان نہیں ہو رہا، پاس ورڈ درست ہے
+Bug Report,High,Negative,ایپ کام نہیں کر رہی
+Bug Report,Medium,Negative,ایپ بہت سست چل رہی ہے
+Bug Report,High,Negative,This page gives a 404: {link}
+Bug Report,High,Negative,"The link {link} is dead, I get ""page not found""."
+Bug Report,High,Negative,"{link} doesn't open for me, just a blank page {platform}"
+Bug Report,Medium,Negative,"Look at {link}, the pictures are missing on that page."
+Bug Report,High,Negative,I followed {link} from your email and it says the token is invalid.
+Bug Report,High,Negative,"Here is the log: {when} ERROR code {code} timeout after 30s, then the [{feature}] stops."
+Bug Report,High,Negative,Traceback attached. The [{feature}] fails with {code} at 10:42:31 and again at 10:42:36.
+Bug Report,High,Negative,The [{feature}] closes itself without any warning.
+Bug Report,High,Negative,"Black screen after the splash logo, then nothing."
+Bug Report,High,Negative,"[{feature}] is unresponsive, I have to restart my phone every time."
+Bug Report,High,Negative,None of the buttons on the [{feature}] react when I tap them.
+Bug Report,High,Negative,The [{feature}] stops halfway and never finishes.
+Bug Report,High,Negative,I've been locked out {when} and the reset email never shows up.
+Bug Report,High,Negative,The password reset link just sends me back to the start.
+Bug Report,High,Negative,It rejects my correct password. I have typed it ten times.
+Bug Report,High,Negative,"I am unable to register, it claims my email is already taken."
+Bug Report,High,Negative,"Unable to complete my booking, the confirm button does nothing."
+Bug Report,High,Negative,"I cannot connect to the [{feature}] anymore, it used to work fine."
+Bug Report,High,Negative,"The [{feature}] won't connect {platform}, it just keeps searching."
+Bug Report,High,Negative,The [{feature}] refuses to start. I restarted twice.
+Bug Report,High,Negative,"Your latest version is unusable, the [{feature}] shuts down within seconds."
+Bug Report,High,Negative,I get an unknown error when I send a message.
+Bug Report,High,Negative,"Messages are not being delivered, they stay on one tick {when}."
+Bug Report,High,Negative,"The [{feature}] just hangs there. No error, no result."
+Bug Report,High,Negative,There's a bug that stops me from finishing my order.
+Bug Report,High,Negative,"Something is wrong with the [{feature}], it won't accept my card number even though it's right."
+Bug Report,High,Negative,Everything I save in the [{feature}] is gone the next time I open it.
+Bug Report,High,Negative,The [{feature}] keeps restarting in the middle of a call.
+Bug Report,High,Negative,I can hear nothing when I play a file in the [{feature}].
+Bug Report,High,Negative,"The [{feature}] has been offline {when}, is anyone looking into it?"
+Bug Report,High,Negative,"Can't sign in with my email or with Google, both fail."
+Bug Report,High,Negative,My account got locked for no reason and I can't do my work.
+Bug Report,High,Negative,"I am stuck on the welcome screen, there is no way to continue."
+Bug Report,High,Negative,After the upgrade none of our reports open.
+Bug Report,High,Negative,We lost access to the [{feature}] {when} and the whole team is waiting.
+Bug Report,High,Negative,the [{feature}] doesnt respond at all pls check
+Bug Report,High,Negative,"its broken, fix it"
+Bug Report,High,Negative,broken link on the [{feature}]
+Bug Report,High,Negative,page not loading
+Bug Report,High,Negative,keeps freezing
+Bug Report,High,Negative,crashes on startup
+Bug Report,High,Negative,stuck on loading screen
+Bug Report,Medium,Negative,The [{feature}] shows somebody else's name next to my photo.
+Bug Report,Medium,Negative,"The total on the [{feature}] is wrong, two items at 100 each come to 300."
+Bug Report,Medium,Negative,The [{feature}] flickers whenever I scroll.
+Bug Report,Medium,Negative,My phone gets really hot when the [{feature}] is open.
+Bug Report,Medium,Negative,Notifications arrive hours late.
+Bug Report,Medium,Negative,I stopped getting notifications {when}.
+Bug Report,Medium,Negative,The [{feature}] marks messages as read before I open them.
+Bug Report,Medium,Negative,The app shows me as offline although I'm connected.
+Bug Report,Medium,Negative,GPS is off by at least two streets in the [{feature}].
+Bug Report,Medium,Negative,The [{feature}] mixes up first name and last name.
+Bug Report,Medium,Negative,"The [{feature}] displays old prices, the shelf says something else."
+Bug Report,Medium,Negative,The same photo gets uploaded twice every time.
+Bug Report,Medium,Negative,Attachments lose their file name when I download them from the [{feature}].
+Bug Report,Medium,Negative,The calendar starts the week on the wrong day whatever I choose.
+Bug Report,Medium,Negative,There is an echo whenever more than two people join.
+Bug Report,Medium,Negative,The [{feature}] forgets my login every single day.
+Bug Report,Medium,Negative,"Copy and paste doesn't work properly in the [{feature}], the formatting goes crazy."
+Bug Report,Medium,Negative,"My progress went back to zero {when}, although I had finished twelve levels."
+Bug Report,Medium,Negative,The search in the [{feature}] can't find items that I can see on the page.
+Bug Report,Medium,Negative,The [{feature}] says I have 3 new messages but there are none.
+Bug Report,Medium,Negative,The app sets itself back to silent mode every night.
+Bug Report,Medium,Negative,Special characters turn into question marks in the [{feature}].
+Bug Report,Medium,Negative,Half of the words in the [{feature}] are cut off {platform}.
+Bug Report,Medium,Negative,The [{feature}] still counts the item I removed.
+Bug Report,Medium,Negative,"It lets me pick a date in the past, that can't be right."
+Bug Report,Medium,Negative,Printing from the [{feature}] leaves the second page empty.
+Bug Report,Medium,Negative,Since the update the [{feature}] opens the wrong page.
+Bug Report,Medium,Negative,The [{feature}] is out of sync between my phone and my computer.
+Bug Report,Medium,Negative,The [{feature}] asks me to accept cookies again on every page.
+Bug Report,Medium,Negative,Zooming in on the [{feature}] makes the picture disappear.
+Bug Report,Medium,Neutral,Noticed something odd: the [{feature}] counts archived items too.
+Bug Report,Medium,Neutral,Bug: in the [{feature}] the back button takes you to the home page instead of the previous page.
+Bug Report,Medium,Neutral,Expected: list sorted by date. Actual: list sorted by name. Page: [{feature}].
+Bug Report,Low,Neutral,There's a spelling mistake in the welcome email.
+Bug Report,Low,Neutral,Cosmetic issue: the [{feature}] heading is not centred.
+Bug Report,Low,Neutral,The help page still mentions a menu that no longer exists. Just so you know.
+Bug Report,Low,Neutral,"Very small thing, the spacing between the icons on the [{feature}] is uneven."
+Bug Report,Urgent,Negative,Our website is down and customers are calling. Fix this now!
+Bug Report,Urgent,Negative,"I'm in the middle of an exam and the [{feature}] froze, please help immediately!"
+Bug Report,Urgent,Negative,All our client records were wiped {when}. This is critical.
+Bug Report,Urgent,Negative,Strangers can open my private photos through the [{feature}]. Fix this today!
+Bug Report,Urgent,Negative,"My account has been hacked, someone is posting from it."
+Bug Report,Urgent,Negative,"Nobody can log in, the whole company is stuck. Emergency!"
+Bug Report,Urgent,Negative,"The [{feature}] stopped working and we go live in 30 minutes, need help ASAP"
+Bug Report,Urgent,Negative,Years of notes have been deleted from my account and I have no copy.
+Bug Report,Urgent,Negative,"Payments are failing for all our customers {when}, this is urgent"
+Bug Report,High,Negative,"{feature} mein error aa raha hai, kuch bhi load nahi hota"
+Bug Report,High,Negative,button dabata hoon to kuch nahi hota
+Bug Report,High,Negative,app install hi nahi ho rahi mere phone pe
+Bug Report,High,Negative,"mera account lock ho gaya hai, khol dein"
+Bug Report,Medium,Negative,notifications nahi aa rahi {when_ur}
+Bug Report,Medium,Negative,"tasveerein upload nahi hoti, atak jati hai"
+Bug Report,High,Negative,website nahi khul rahi
+Bug Report,High,Negative,صفحہ نہیں کھل رہا
+Bug Report,High,Negative,مجھے ہر بار ایرر آتا ہے
+Bug Report,High,Negative,میرا اکاؤنٹ لاک ہو گیا ہے
+Bug Report,Medium,Negative,تصویریں اپ لوڈ نہیں ہو رہیں
+Bug Report,High,Negative,The link {link} gives me an error.
+Bug Report,High,Negative,When I open {link} it sends me back to the home page.
+Bug Report,High,Negative,Checkout at {link} fails with error {code}.
+Bug Report,Medium,Negative,Here is a video of the problem with the [{feature}]: {link}
+Bug Report,Medium,Negative,Screenshot of the broken [{feature}]: {link}
+Bug Report,Medium,Negative,My profile is at {link} and the photo doesn't show.
+Bug Report,High,Negative,Your site {link} has been down {when}.
+Bug Report,High,Negative,I've tried everything and still can't get past the [{feature}].
+Bug Report,High,Negative,I can't see any of my orders in the [{feature}] anymore.
+Bug Report,High,Negative,The [{feature}] won't show my ticket and I leave tomorrow.
+Bug Report,High,Negative,My files got corrupted after I used the [{feature}].
+Bug Report,Urgent,Negative,I can read other people's messages in the [{feature}]!
+Bug Report,Urgent,Negative,Somebody else's bank card is showing in my [{feature}].
+Bug Report,Urgent,Negative,My meeting starts in ten minutes and the [{feature}] won't open!!
+Bug Report,Urgent,Negative,Everything I stored in the [{feature}] was erased overnight.
+Bug Report,Urgent,Negative,"We can't take orders, the whole [{feature}] is down."
+Bug Report,High,Negative,"Oh great, the [{feature}] is broken again. Well done."
+Bug Report,High,Negative,"Another update, another thing that stopped working. This time it's the [{feature}]."
+Bug Report,High,Negative,Fantastic. I updated the app and lost the [{feature}] completely.
+Bug Report,High,Negative,"Wonderful, an hour of work gone because the [{feature}] crashed. Thanks for nothing."
+Bug Report,Medium,Negative,"I like the app, but the [{feature}] is full of bugs."
+Bug Report,Medium,Negative,"Good idea, poor execution. The [{feature}] fails half of the time."
+Bug Report,Medium,Neutral,"Hello, I think I found an issue in the [{feature}]. The total is not updated after I remove an item."
+Bug Report,Medium,Neutral,"For your information, the [{feature}] doesn't work when the browser language is set to {language}."
+Bug Report,Medium,Neutral,The [{feature}] ignores the time zone I picked in settings.
+Bug Report,Medium,Neutral,The [{feature}] sometimes loads the desktop version on a phone.
+Bug Report,Low,Neutral,The footer link to the [{feature}] points to an old page. Low priority.
+Bug Report,Low,Neutral,"Slight alignment issue on the [{feature}], nothing major."
+Bug Report,High,Negative,I can't login to my account.
+Bug Report,High,Negative,Unable to log in {when}.
+Bug Report,High,Negative,"I can't access my account, please help."
+Bug Report,High,Negative,My account is locked and I don't know why.
+Bug Report,High,Negative,My account was suspended although I did nothing wrong.
+Bug Report,High,Negative,"I can't upload a photo, it always fails."
+Bug Report,High,Negative,The app crashes when I try to upload a photo.
+Bug Report,High,Negative,The website crashes whenever I open my cart.
+Bug Report,High,Negative,The app keeps closing on its own.
+Bug Report,High,Negative,The site is not loading {platform}.
+Bug Report,High,Negative,Error message pops up when I press the submit button.
+Bug Report,High,Negative,There is an error on the [{feature}].
+Bug Report,High,Negative,"There's a problem with the [{feature}], it gives an error."
+Bug Report,High,Negative,I found a bug in the [{feature}]. It crashes when I leave a field empty.
+Bug Report,High,Negative,{link} is broken.
+Bug Report,High,Negative,{link} shows error {code}
+Bug Report,High,Negative,the page {link} is not working
+Bug Report,Medium,Negative,The page {link} loads without any pictures.
+Bug Report,Medium,Negative,Emails are delayed by hours.
+Bug Report,Medium,Negative,My settings keep going back to default.
+Bug Report,Medium,Negative,The [{feature}] swaps the names of two of my customers.
+Bug Report,Medium,Negative,Letters with accents look broken in the [{feature}].
+Bug Report,Medium,Negative,My streak was reset although I used the app every day.
+Bug Report,Urgent,Negative,Someone broke into my account and is using my name.
+Bug Report,Urgent,Negative,"My account has been compromised, lock it right away!"
+Bug Report,Urgent,Negative,"I think there has been a data leak, I can see a stranger's address in my account."
+Bug Report,Urgent,Negative,The whole system went down {when} and our staff can't work. Urgent!
+Bug Report,Urgent,Negative,"All of my data was deleted, please restore it as soon as possible."
+Bug Report,High,Negative,ایپ کھلتے ہی بند ہو جاتی ہے
+Bug Report,High,Negative,پیج لوڈ نہیں ہو رہا، ایرر آ رہا ہے
+Bug Report,High,Negative,پاس ورڈ ری سیٹ نہیں ہو رہا
+Bug Report,Medium,Negative,نوٹیفکیشن نہیں آ رہے
+Bug Report,High,Negative,"app chal hi nahi rahi, error deti hai"
+Bug Report,High,Negative,bar bar logout ho jata hai
+Bug Report,High,Negative,Server is down.
+Bug Report,High,Negative,The server is not responding {when}.
+Bug Report,Urgent,Negative,"URGENT: server down, all users affected"
+Bug Report,Urgent,Negative,"There is an outage {when}, none of our customers can get in!"
+Bug Report,Urgent,Negative,"I think there's a security problem, I got into my account without a password."
+Bug Report,Urgent,Negative,Security issue: the [{feature}] shows my full card number to everyone.
+Bug Report,High,Negative,It's not letting me sign in.
+Bug Report,High,Negative,It won't let me save anything on the [{feature}].
+Bug Report,High,Negative,The app doesn't let me go past the first step.
+Bug Report,High,Negative,The system is not letting us create new orders.
+Bug Report,Medium,Negative,The [{new}] looks strange {platform}.
+Bug Report,Medium,Negative,"[{new}] looks odd, some text is invisible."
+Bug Report,High,Negative,[{new}] doesn't work {platform}.
+Bug Report,High,Negative,When I turn on [{new}] the app crashes.
+Bug Report,Medium,Negative,"There is something wrong with [{new}], it switches itself off."
+Bug Report,High,Negative,[{new}] stopped working {when}.
+Bug Report,Medium,Negative,The colours in [{new}] are all wrong {platform}.
+Bug Report,Urgent,Negative,"My data is missing after the update, please help!"
+Bug Report,High,Negative,The [{feature}] creates empty files since the last version. This is blocking our work.
+Bug Report,High,Negative,The save button is unresponsive.
+Bug Report,High,Negative,Keep getting error {code} when I call your API.
+Bug Report,Medium,Negative,The [{feature}] shows {city} although I live in {country}.
+Bug Report,Medium,Negative,The [{feature}] thinks I'm in {country}.
+Bug Report,Medium,Negative,The [{feature}] still has last month's numbers.
+Bug Report,Medium,Negative,The [{feature}] is always a few minutes behind.
+Bug Report,Medium,Negative,I entered 5 and the [{feature}] saved 50.
+Bug Report,Medium,Negative,I booked for Tuesday and the [{feature}] put me on Thursday.
+Bug Report,Medium,Negative,[{feature}] goes back to the old setting every time.
+Bug Report,Medium,Negative,The [{feature}] repeats the first item forever.
+Bug Report,Medium,Negative,"[{feature}] reads 0 all day, that's not right."
+Bug Report,Medium,Negative,[{feature}] plays too fast whatever I choose.
+Bug Report,Medium,Negative,The [{feature}] is in French and I never asked for that.
+Bug Report,Medium,Negative,items keep disappearing from the [{feature}]
+Bug Report,Medium,Negative,things I delete in the [{feature}] come back the next day
+Bug Report,Medium,Negative,The [{feature}] shows the pictures upside down.
+Bug Report,Medium,Negative,[{feature}] mixes up my two accounts.
+Bug Report,Medium,Negative,I picked dollars but the [{feature}] shows euros.
+Bug Report,Medium,Negative,Whenever I turn my tablet the [{feature}] clears itself.
+Bug Report,Medium,Negative,The [{feature}] recorded a run while I was in bed.
+Bug Report,High,Negative,The [{feature}] quit on me after I changed my phone.
+Bug Report,High,Negative,[{feature}] isn't syncing {when}.
+Bug Report,High,Negative,I land on an empty page after the [{feature}].
+Bug Report,High,Negative,I sent the form twice and it was never saved.
+Bug Report,High,Negative,The other person can't see me during calls.
+Bug Report,High,Negative,Nobody can hear me in the [{feature}] although the volume is up.
+Bug Report,High,Negative,The [{feature}] says I never finished although I did.
+Bug Report,High,Negative,[{feature}] opens and closes again straight after.
+Bug Report,High,Negative,just grey squares instead of the [{feature}]
+Bug Report,High,Negative,I changed my number and now I'm not able to get into my account.
+Bug Report,High,Negative,I submitted it twice and both times it was marked as missing.
+Bug Report,Low,Neutral,A word on the [{feature}] is missing a letter.
+Bug Report,Low,Neutral,"The word ""Address"" is written ""Adress"" on the [{feature}]."
+Bug Report,Urgent,Negative,"My account was taken over and they changed my details, freeze it!"
+Bug Report,Urgent,Negative,"Nobody in our office can open the [{feature}], people are waiting, please hurry."
+Bug Report,Urgent,Negative,The [{feature}] won't confirm and I need it right now!
+Bug Report,High,Negative,"[{feature}] nahi aa raha, ek ghante se koshish kar raha hoon"
+Bug Report,High,Negative,code nahi aa raha mobile pe
+Bug Report,High,Negative,بٹن کام نہیں کر رہا
+Bug Report,High,Negative,With more than {n}00 rows the [{feature}] hangs.
+Bug Report,High,Negative,"It froze at 14:32 and again at 15:05, version 3.{n}."
+Bug Report,High,Negative,The [{feature}] went offline at 9 am and {n}0 people are waiting.
+Bug Report,Medium,Negative,The [{feature}] adds 0.5 and 0.5 and says 0.99.
+Bug Report,Medium,Negative,The [{feature}] rounds 4.5 down to 4.
+Bug Report,Medium,Negative,The [{feature}] says {n} but I can only count 2.
+Bug Report,Medium,Negative,The [{feature}] uses 4 GB of memory after 10 minutes.
+Bug Report,Medium,Negative,It says 12% battery left on the [{feature}] when it is at 80%.
+Bug Report,High,Negative,Version {n}.1 won't install on iOS 17.
+Bug Report,Medium,Negative,My 5 km run shows up as 0.5 km in the [{feature}].
+Bug Report,High,Negative,"3 of us tried it, 3 different phones, same result: the [{feature}] doesn't open."
+Bug Report,Urgent,Negative,The portal is offline in the middle of the exam and {n}0 students are waiting!
+Bug Report,Urgent,Negative,"All {n} of our branches are offline, customers are queueing. Please hurry!"
+Feature Request,Medium,Positive,It would be awesome if you could add [{new}] to the app.
+Feature Request,Medium,Positive,"Hi team, I'd love to see [{new}] in the next version!"
+Feature Request,Medium,Positive,"Would love [{new}], it would save me so much time."
+Feature Request,Medium,Positive,Love the product. One thing missing for me is [{new}].
+Feature Request,Medium,Positive,Big fan of your app! [{new}] would make it perfect.
+Feature Request,Medium,Positive,"You guys should totally add [{new}], that would be amazing"
+Feature Request,Medium,Positive,Really enjoying the new design. It would be even better with [{new}].
+Feature Request,Medium,Positive,Would be super cool to have [{new}] 😍
+Feature Request,Medium,Positive,Your team is doing great work. Please think about [{new}] next!
+Feature Request,Medium,Positive,It would be so good to have [{new}] on the {feature}!
+Feature Request,Medium,Neutral,Please add [{new}].
+Feature Request,Medium,Neutral,Can you add [{new}] to the {feature}?
+Feature Request,Medium,Neutral,Feature request: [{new}].
+Feature Request,Medium,Neutral,Is there any plan to support [{new}]?
+Feature Request,Medium,Neutral,It would be helpful to have [{new}] on the {feature}.
+Feature Request,Medium,Neutral,Suggestion: [{new}] for the {feature}. Right now I do it manually.
+Feature Request,Medium,Neutral,I wish the {feature} had [{new}].
+Feature Request,Medium,Neutral,Could you please consider adding [{new}]? Our team needs it for reporting.
+Feature Request,Medium,Neutral,Would it be possible to get [{new}]?
+Feature Request,Medium,Neutral,How about adding [{new}]?
+Feature Request,Medium,Neutral,Any chance you could build [{new}]?
+Feature Request,Medium,Neutral,My suggestion is to allow [{new}] so that managers can approve things faster.
+Feature Request,Medium,Neutral,pls add [{new}]
+Feature Request,Medium,Neutral,add [{new}] please
+Feature Request,Medium,Neutral,I think users would benefit from [{new}].
+Feature Request,Medium,Neutral,There should be an option for [{new}] in settings.
+Feature Request,Medium,Neutral,It'd be great to have an [export to Excel] button.
+Feature Request,Medium,Neutral,Please let us choose the colour of the labels on the [{feature}].
+Feature Request,Medium,Neutral,Can you make the [{feature}] available offline?
+Feature Request,Medium,Neutral,Could the [{feature}] remember my last filter?
+Feature Request,Medium,Neutral,I'd like to receive a weekly summary by email instead of a daily one.
+Feature Request,Medium,Neutral,It would be useful if the [{feature}] showed the total at the top.
+Feature Request,Medium,Neutral,Requesting [{new}] support.
+Feature Request,Medium,Neutral,As someone with poor eyesight I would really appreciate [{new}].
+Feature Request,Medium,Neutral,Right now I have to copy everything by hand. [{new}] would fix that.
+Feature Request,Medium,Neutral,Can we get [{new}] like we had in the old version?
+Feature Request,Medium,Neutral,"Please bring back [{new}], I used it every day."
+Feature Request,Medium,Neutral,When will [{new}] be available?
+Feature Request,Medium,Neutral,Do you plan to release [{new}] for Android?
+Feature Request,Medium,Neutral,I'd pay extra for [{new}].
+Feature Request,Medium,Neutral,Allow users to set their own reminders on the [{feature}].
+Feature Request,Medium,Neutral,Please allow more than five team members on the free plan.
+Feature Request,Medium,Neutral,It would help if I could pay with [{wallet}].
+Feature Request,Medium,Neutral,kindly add [{new}] option in the app
+Feature Request,Medium,Neutral,Include [{new}] in the next update.
+Feature Request,Medium,Neutral,Your app needs [{new}].
+Feature Request,Medium,Neutral,[{new}] would be a great addition.
+Feature Request,Medium,Neutral,I suggest you add [{new}] to the {feature}.
+Feature Request,Medium,Neutral,Wishlist for next release: [{new}] and faster search.
+Feature Request,Medium,Neutral,Can the {feature} support [{new}] in future?
+Feature Request,Medium,Neutral,We'd like to see [{new}] integrated with the {feature}.
+Feature Request,Medium,Neutral,My clients keep asking me for [{new}].
+Feature Request,Medium,Neutral,It would be nice if I could undo a deletion on the [{feature}].
+Feature Request,Medium,Neutral,"please make the text bigger on the [{feature}], or give us a setting for it"
+Feature Request,Medium,Neutral,Have you thought about [{new}]? It would help small shops like mine.
+Feature Request,Medium,Neutral,Can you increase the upload limit on the [{feature}]? 5 MB is too small.
+Feature Request,Medium,Neutral,Make it possible to reply directly from the [{feature}].
+Feature Request,Medium,Neutral,[{new}] please
+Feature Request,Medium,Neutral,need [{new}]
+Feature Request,Medium,Neutral,Idea: let me pin my favourite items to the top of the [{feature}].
+Feature Request,Medium,Neutral,It would make sense to show delivery cost on the [{feature}] before I enter my address.
+Feature Request,Medium,Neutral,Would you consider a cheaper plan for freelancers? I only need [{new}].
+Feature Request,Medium,Neutral,Hoping you can support [{new}] so I don't have to use a second tool.
+Feature Request,Medium,Neutral,Could we have the [{feature}] in Urdu as well?
+Feature Request,Medium,Neutral,I want to be able to hide items I don't use on the [{feature}].
+Feature Request,Medium,Negative,I can't believe you still don't have [{new}]. Every other app has it.
+Feature Request,Medium,Negative,Still no [{new}] after two years? Come on.
+Feature Request,Medium,Negative,The lack of [{new}] is really annoying. Please add it.
+Feature Request,Medium,Negative,You removed [{new}] and now the app is useless to me. Bring it back.
+Feature Request,Medium,Negative,So frustrating that I can't get [{new}]. Please add it already.
+Feature Request,Low,Neutral,"Nice to have, no rush: [{new}] on the {feature}."
+Feature Request,Low,Neutral,Low priority idea: [{new}]. Would make things a bit easier.
+Feature Request,Low,Positive,"Just an idea for someday, [{new}] would be cool!"
+Feature Request,Low,Neutral,"Whenever you have time, maybe look at adding [{new}]."
+Feature Request,High,Neutral,"We need [{new}] before we can roll this out to 200 staff, please treat it as urgent."
+Feature Request,High,Negative,We will have to switch to another tool if [{new}] isn't added soon. It is urgent for us.
+Feature Request,High,Neutral,"Need [{new}] urgently for compliance, when can we expect it?"
+Feature Request,Medium,Neutral,[{new}] ka option add kar dein please
+Feature Request,Medium,Positive,agar [{new}] aa jaye to app zabardast ho jaye gi
+Feature Request,Medium,Neutral,kya aap [{new}] add kar sakte hain?
+Feature Request,Medium,Neutral,app mein [{new}] hona chahiye
+Feature Request,Medium,Neutral,براہ کرم ایپ میں ڈارک موڈ شامل کریں
+Feature Request,Medium,Neutral,ایپ میں اردو زبان کا آپشن ہونا چاہیے
+Feature Request,Medium,Neutral,Please include [{new}] in a future version.
+Feature Request,Medium,Neutral,I'd suggest [{new}] for the {feature}.
+Feature Request,Medium,Neutral,We really need [{new}] in the {feature}.
+Feature Request,Medium,Neutral,Is it possible to add [{new}]?
+Feature Request,Medium,Neutral,Could you add [{new}]?
+Feature Request,Medium,Neutral,Can you please add [{new}] for iPad users?
+Feature Request,Medium,Neutral,My team would use [{new}] every day.
+Feature Request,Medium,Neutral,A small request: [{new}].
+Feature Request,Medium,Neutral,Request: let us export the [{feature}] as a PDF.
+Feature Request,Medium,Neutral,I would like the option to turn off sounds in the [{feature}].
+Feature Request,Medium,Neutral,It would be better if the [{feature}] opened on today's date.
+Feature Request,Medium,Neutral,It would be nice to be able to zoom in on the [{feature}].
+Feature Request,Medium,Neutral,Please give us a way to archive old items in the [{feature}].
+Feature Request,Medium,Neutral,Please let me set a different currency for each project.
+Feature Request,Medium,Neutral,let us change the font size please
+Feature Request,Medium,Neutral,Let me choose which days I get reminders.
+Feature Request,Medium,Neutral,Allow me to assign one task to two people.
+Feature Request,Medium,Neutral,"Add a button to copy the link, that would be handy."
+Feature Request,Medium,Neutral,Add an option to hide completed items from the [{feature}].
+Feature Request,Medium,Neutral,Any plans for [{new}]?
+Feature Request,Medium,Neutral,Are you planning to support [{new}]?
+Feature Request,Medium,Neutral,Is [{new}] on your roadmap?
+Feature Request,Medium,Neutral,Will you ever add [{new}]?
+Feature Request,Medium,Neutral,Would be useful to filter the [{feature}] by price.
+Feature Request,Medium,Neutral,Would be good to have [{new}].
+Feature Request,Medium,Neutral,Would be nice if I could rename my lists.
+Feature Request,Medium,Neutral,Would it be possible to show the seller's rating on the [{feature}]?
+Feature Request,Medium,Neutral,One improvement I'd like: show the remaining balance on the [{feature}].
+Feature Request,Medium,Neutral,An improvement for the [{feature}]: group items by month.
+Feature Request,Medium,Neutral,Suggestion for improvement: larger buttons on the [{feature}].
+Feature Request,Medium,Neutral,I have an idea: customers could rate each delivery on the [{feature}].
+Feature Request,Medium,Neutral,Have you considered [{new}]?
+Feature Request,Medium,Neutral,How about letting users save their favourite searches?
+Feature Request,Medium,Neutral,What about [{new}] for the next release?
+Feature Request,Medium,Neutral,If you added [{new}] I would upgrade right away.
+Feature Request,Medium,Neutral,The one feature I'm missing is [{new}].
+Feature Request,Medium,Neutral,I miss [{new}] from your competitor's app.
+Feature Request,Medium,Neutral,Other apps let me do this with one click. Could you support [{new}]?
+Feature Request,Medium,Neutral,Kindly provide [{new}] in the {feature}.
+Feature Request,Medium,Neutral,Requesting a feature where parents can see the [{feature}] too.
+Feature Request,Medium,Neutral,Our accountant would love to get [{new}].
+Feature Request,Medium,Neutral,It'd be useful to send the [{feature}] to more than one email.
+Feature Request,Medium,Neutral,Please support [{wallet}] as a payment option.
+Feature Request,Medium,Neutral,Support for [{new}] would be appreciated.
+Feature Request,Medium,Neutral,Integrate with [{wallet}] please.
+Feature Request,Medium,Neutral,Please make the [{feature}] work offline when I travel.
+Feature Request,Medium,Neutral,please increase the number of photos we can attach
+Feature Request,Medium,Neutral,You should let people reply to a comment.
+Feature Request,Medium,Neutral,you should add [{new}]
+Feature Request,Medium,Neutral,want [{new}]
+Feature Request,Medium,Neutral,I wish I could reorder the widgets.
+Feature Request,Medium,Neutral,I wish there was [{new}].
+Feature Request,Medium,Neutral,Wish you had [{new}] too.
+Feature Request,Medium,Positive,Great app! Please add [{new}].
+Feature Request,Medium,Positive,Awesome work so far. [{new}] would be the cherry on top!
+Feature Request,Medium,Positive,I love how simple it is. Could you also support [{new}]?
+Feature Request,Medium,Positive,"Thanks for the last update, it's great! Next on my wishlist: [{new}]."
+Feature Request,Medium,Positive,I would be so happy if you added [{new}]!
+Feature Request,Medium,Positive,It would be fantastic to have [{new}] ❤️
+Feature Request,Medium,Positive,"Can't wait for [{new}], please make it happen!"
+Feature Request,Medium,Positive,"Loving it so far, my only wish is [{new}]."
+Feature Request,Medium,Negative,How can an app in this price range not have [{new}]?
+Feature Request,Medium,Negative,"I'm tired of doing this by hand, please add [{new}]."
+Feature Request,Medium,Negative,It's ridiculous that there is no [{new}]. Please fix that.
+Feature Request,Medium,Negative,Why is there no option for [{new}]? Really disappointing.
+Feature Request,Low,Neutral,No hurry with this one: [{new}] would be nice.
+Feature Request,Low,Neutral,"Not important, but [{new}] might be a nice touch one day."
+Feature Request,Medium,Neutral,[{new}] bhi add karein
+Feature Request,Medium,Neutral,[{new}] wala feature chahiye
+Feature Request,Medium,Neutral,"ek suggestion hai, [{new}] add kar dein"
+Feature Request,Medium,Neutral,font thora bara karne ka option dein
+Feature Request,Medium,Neutral,ایپ میں سرچ کا آپشن شامل کریں
+Feature Request,Medium,Neutral,براہ کرم آف لائن موڈ بھی دیں
+Feature Request,Medium,Positive,It would be amazing if the app had [{new}].
+Feature Request,Medium,Positive,It would be great if you could add [{new}]!
+Feature Request,Medium,Positive,I would love to have [{new}] in the {feature}.
+Feature Request,Medium,Positive,I'd absolutely love [{new}].
+Feature Request,Medium,Positive,"Hey team, awesome app! Could you add [{new}]?"
+Feature Request,Medium,Positive,Hi! Really like what you've built. [{new}] would be awesome.
+Feature Request,Medium,Positive,"Super happy with the app. If you could just add [{new}], it would be perfect!"
+Feature Request,Medium,Positive,Fantastic tool. Would love to see [{new}] soon.
+Feature Request,Medium,Positive,You are doing an amazing job! A [{feature}] with more colours would be lovely.
+Feature Request,Medium,Positive,My whole family loves it. Please consider [{new}] for us!
+Feature Request,Medium,Positive,This is my favourite app. [{new}] would make it even better.
+Feature Request,Medium,Positive,[{new}] would be amazing!!
+Feature Request,Medium,Positive,Adding [{new}] would be so cool!
+Feature Request,Medium,Positive,How awesome would it be to have [{new}]?
+Feature Request,Medium,Neutral,A way to print the [{feature}] would help us.
+Feature Request,Medium,Neutral,A setting to turn off autoplay would help.
+Feature Request,Medium,Neutral,We would benefit from [{new}] on the {feature}.
+Feature Request,Medium,Neutral,Can you build something like [{new}] for schools?
+Feature Request,Medium,Neutral,Can you let us customise the [{feature}]?
+Feature Request,Medium,Neutral,Can I get an option to sort the [{feature}] by name?
+Feature Request,Medium,Neutral,Could you extend the [{feature}] to show last year's numbers too?
+Feature Request,Medium,Neutral,I would find [{new}] useful.
+Feature Request,Medium,Neutral,I'd find it easier if the [{feature}] had tabs.
+Feature Request,Medium,Neutral,I propose adding [{new}].
+Feature Request,Medium,Neutral,It is time to add [{new}] I think.
+Feature Request,Medium,Neutral,It lacks [{new}].
+Feature Request,Medium,Neutral,The {feature} should support [{new}].
+Feature Request,Medium,Neutral,The app should let me hide my last seen.
+Feature Request,Medium,Neutral,The app is missing [{new}].
+Feature Request,Medium,Neutral,We are missing [{new}] in the {feature}.
+Feature Request,Medium,Neutral,Is [{new}] coming soon?
+Feature Request,Medium,Neutral,Could the reminder repeat every two weeks? Right now it's only daily or monthly.
+Feature Request,Medium,Neutral,"Please extend the trial to 30 days, two weeks is not enough to test it."
+Feature Request,Medium,Neutral,Please offer the [{feature}] in more languages.
+Feature Request,Medium,Neutral,Please allow us to download the [{feature}] as a spreadsheet.
+Feature Request,Medium,Neutral,Please make [{new}] possible.
+Feature Request,Medium,Neutral,Please think about colour-blind users when you redesign the [{feature}].
+Feature Request,Medium,Neutral,It would help to see who changed what in the [{feature}].
+Feature Request,Medium,Neutral,Being able to duplicate an order would save us time.
+Feature Request,Medium,Neutral,Being able to tag a colleague in the [{feature}] would be useful.
+Feature Request,Medium,Neutral,Give us [{new}] please.
+Feature Request,Medium,Negative,No [{new}]? Seriously? Please add it.
+Feature Request,Medium,Negative,I am disappointed that [{new}] is still missing.
+Feature Request,Medium,Negative,We asked for [{new}] a year ago and nothing happened.
+Feature Request,Medium,Neutral,Can you add a calendar view?
+Feature Request,Medium,Neutral,Please add an option to export my data.
+Feature Request,Medium,Neutral,Please add more payment options.
+Feature Request,Medium,Neutral,Allow users to choose their own colours on the [{feature}].
+Feature Request,Medium,Neutral,Allow customers to edit an order after placing it.
+Feature Request,Medium,Neutral,Let us pin messages to the top of the [{feature}].
+Feature Request,Medium,Neutral,Let me hide the prices on the [{feature}].
+Feature Request,Medium,Neutral,I want an option to pause notifications at night.
+Feature Request,Medium,Neutral,I'd like the [{feature}] to update by itself.
+Feature Request,Medium,Neutral,I'd like to be able to edit a message after sending it.
+Feature Request,Medium,Neutral,Increase the number of characters allowed in the [{feature}].
+Feature Request,Medium,Neutral,Customers keep asking us for [{new}].
+Feature Request,Medium,Neutral,Everyone in my office wants [{new}].
+Feature Request,Medium,Negative,Two years and still no [{new}].
+Feature Request,Medium,Negative,Every competitor offers [{new}] except you.
+Feature Request,Medium,Neutral,سرچ کو مزید بہتر بنائیں اور فلٹر شامل کریں
+Feature Request,Medium,Neutral,براہ کرم فنگر پرنٹ لاگ ان کا آپشن دیں
+Feature Request,Medium,Neutral,Please integrate with [{tool}].
+Feature Request,Medium,Neutral,Can you connect the {feature} to [{tool}]?
+Feature Request,Medium,Neutral,Integration with [{tool}] would be great.
+Feature Request,Medium,Neutral,Do you plan to support [{tool}]?
+Feature Request,Medium,Neutral,Would be handy if the [{feature}] let me save my own items.
+Feature Request,Medium,Neutral,A way to split the bill would be good.
+Feature Request,Medium,Neutral,It'd save us hours if we could add items by scanning.
+Feature Request,Medium,Neutral,Please make the [{feature}] work in {language} too.
+Feature Request,Medium,Neutral,Please put in a timer.
+Feature Request,Medium,Neutral,Let me share the [{feature}] with my family.
+Feature Request,Medium,Neutral,Longer voice recordings please!
+Feature Request,Medium,Neutral,Switching between two accounts without logging out would be great.
+Feature Request,Medium,Neutral,It would help to be able to copy last year's setup.
+Feature Request,Medium,Neutral,"A ""repeat last order"" button would be nice."
+Feature Request,Medium,Neutral,The option to hide my last seen would make me feel safer.
+Feature Request,Medium,Neutral,Could prices be shown in rupees as well?
+Feature Request,Medium,Neutral,let me rename the folders
+Feature Request,Medium,Neutral,An overview of the whole month would make planning simpler.
+Feature Request,Medium,Negative,How is there still no [{new}] in this app?
+Feature Request,Medium,Negative,"My eyes hurt at night, why is there no [{new}]?"
+Feature Request,Medium,Negative,Such a basic thing and it's missing: [{new}].
+Feature Request,Medium,Negative,Why can't I just schedule a message?
+Feature Request,Medium,Positive,"Absolutely adore this app, could you put in [{new}] too?"
+Feature Request,Medium,Positive,I'd be over the moon if you added [{new}].
+Feature Request,Medium,Neutral,app ko {language} mein bhi karein
+Feature Request,Medium,Neutral,is mein [{new}] bhi hona chahiye
+Feature Request,Medium,Neutral,Please raise the limit from {n} to 100 items in the [{feature}].
+Feature Request,Medium,Neutral,Could the [{feature}] show 24 hour time instead of am and pm?
+Feature Request,Medium,Neutral,"We have {n} branches, can each one get its own [{feature}]?"
+Billing Issue,High,Negative,I was charged twice for my [{plan}] this month. Please refund one of the payments.
+Billing Issue,High,Negative,You charged me {amount} after I cancelled my [{plan}].
+Billing Issue,High,Negative,My card was charged {amount} but I never got a confirmation.
+Billing Issue,High,Negative,Refund still not received after {n} days. Order {order}.
+Billing Issue,High,Negative,I cancelled my [{plan}] last month and you are still taking money from my account.
+Billing Issue,High,Negative,There is a charge of {amount} on my statement that I don't recognise.
+Billing Issue,High,Negative,Paid {amount} for the [{plan}] but my account still shows free.
+Billing Issue,High,Negative,I was billed for the whole year when I only signed up for one month.
+Billing Issue,High,Negative,Where is my refund? You said {n} days.
+Billing Issue,High,Negative,"Payment went through twice, {amount} each. I only placed one order."
+Billing Issue,High,Negative,My free trial ended and you took {amount} without any warning.
+Billing Issue,High,Negative,you guys charged me {amount} for nothing i want my money back
+Billing Issue,High,Negative,Overcharged by {amount} on order {order}.
+Billing Issue,High,Negative,The discount code was accepted but I was still charged full price.
+Billing Issue,High,Negative,You raised the price of the [{plan}] without telling anyone. I want a refund.
+Billing Issue,High,Negative,Payment failed but the money has left my bank account. Order {order}.
+Billing Issue,High,Negative,I returned the {item} two weeks ago and still have no refund.
+Billing Issue,High,Negative,Customer service promised a refund of {amount} and nothing has arrived.
+Billing Issue,High,Negative,You took {amount} out of my account without permission.
+Billing Issue,High,Negative,I've been paying for the [{plan}] for {n} months and just noticed you bill me for two accounts.
+Billing Issue,High,Negative,Refund please. Order {order} never arrived.
+Billing Issue,High,Negative,refund
+Billing Issue,High,Negative,REFUND MY MONEY
+Billing Issue,High,Negative,I want my money back
+Billing Issue,High,Negative,"this is a rip-off, you took {amount} and gave me nothing"
+Billing Issue,High,Negative,Double payment on order {order}
+Billing Issue,High,Negative,charged twice!!
+Billing Issue,High,Negative,Subscription shows as expired even though I paid {amount} {when}.
+Billing Issue,High,Negative,I was promised {percent}% off for the first year but got billed the full {amount}.
+Billing Issue,High,Negative,The app charged me for a ride I cancelled.
+Billing Issue,High,Negative,I was charged for express delivery but it came by standard post.
+Billing Issue,High,Negative,Stop charging me. I closed my account in {month}.
+Billing Issue,High,Negative,The app crashed while I was paying and now I've been charged two times.
+Billing Issue,High,Negative,My bank shows {amount} pending from you {when} but there is no order in my account.
+Billing Issue,High,Negative,"You refunded the wrong amount, I'm still owed {amount}."
+Billing Issue,Medium,Negative,"Invoice {order} has the wrong amount, it should be {amount}."
+Billing Issue,Medium,Negative,The VAT on my invoice is calculated incorrectly.
+Billing Issue,Medium,Negative,My payment keeps getting declined although my card works everywhere else.
+Billing Issue,Medium,Negative,Hidden fees again. The total was {amount} more than the listed price.
+Billing Issue,Medium,Negative,"Your exchange rate is way off, I paid {amount} more than I should have."
+Billing Issue,Medium,Negative,"I don't understand this bill at all, nothing on it matches what I ordered."
+Billing Issue,Medium,Neutral,Can you send me an invoice for {amount} paid in {month}?
+Billing Issue,Medium,Neutral,Please update the company name on my invoice {order}.
+Billing Issue,Medium,Neutral,I need a receipt for my last payment for tax purposes.
+Billing Issue,Medium,Neutral,How do I cancel my [{plan}]?
+Billing Issue,Medium,Neutral,I'd like to cancel my [{plan}] before the next billing date.
+Billing Issue,Medium,Neutral,Please switch me from monthly to yearly billing.
+Billing Issue,Medium,Neutral,"I want to downgrade from the [{plan}] to the free one, will I be charged again?"
+Billing Issue,Medium,Neutral,"My credit card expired, how can I update the payment method?"
+Billing Issue,Medium,Neutral,Why is my bill higher this month?
+Billing Issue,Medium,Neutral,What is the {amount} fee on my last invoice for?
+Billing Issue,Medium,Neutral,Can I get a copy of all invoices from last year?
+Billing Issue,Medium,Neutral,"I upgraded to the [{plan}] in the middle of the month, how is that billed?"
+Billing Issue,Medium,Neutral,Please remove my card details from your system.
+Billing Issue,Medium,Neutral,Does the [{plan}] renew automatically? I don't want to be billed again.
+Billing Issue,Medium,Neutral,"I paid by bank transfer {when}, can you confirm you received it?"
+Billing Issue,Medium,Neutral,Can I pay the invoice in two instalments?
+Billing Issue,Medium,Neutral,Our finance team needs a PO number on invoice {order}.
+Billing Issue,Medium,Neutral,question about my last bill
+Billing Issue,Medium,Neutral,I accidentally bought the [{plan}] instead of the other one. Can this be changed?
+Billing Issue,Medium,Neutral,"My employer needs the invoice in the company's name, not mine."
+Billing Issue,Medium,Neutral,Please stop auto-renewal on my account.
+Billing Issue,Medium,Neutral,cancel my subscription
+Billing Issue,Medium,Neutral,invoice please
+Billing Issue,Medium,Neutral,Could you resend the receipt for order {order}? The first email never reached me.
+Billing Issue,Medium,Neutral,Where can I download my old invoices?
+Billing Issue,Low,Neutral,"Just checking which card is on file for my account, no rush."
+Billing Issue,Medium,Neutral,How long do refunds usually take?
+Billing Issue,Medium,Neutral,"What does ""pro-rated"" mean on my invoice?"
+Billing Issue,Medium,Positive,Thanks for the quick help last time! Could you also resend my invoice {order}?
+Billing Issue,Urgent,Negative,You have charged my card {n} times today! Stop this immediately and refund me.
+Billing Issue,Urgent,Negative,"URGENT refund needed, {amount} was taken by mistake and my rent is due today."
+Billing Issue,Urgent,Negative,"My card is being charged again and again since this morning, please stop it right now!"
+Billing Issue,Urgent,Negative,"Unauthorised payments from my account, someone is using my card on your site. Block it immediately."
+Billing Issue,High,Negative,paise kat gaye lekin order confirm nahi hua
+Billing Issue,High,Negative,"mera refund abhi tak nahi aya, {n} din ho gaye"
+Billing Issue,High,Negative,"do dafa payment kat gayi hai, please wapis karein"
+Billing Issue,High,Negative,"{amount} zyada charge kiye hain aap ne, refund karein"
+Billing Issue,Medium,Neutral,meri invoice bhej dein please
+Billing Issue,Medium,Neutral,subscription cancel kaise karun?
+Billing Issue,High,Negative,میرے اکاؤنٹ سے دو بار پیسے کٹ گئے ہیں
+Billing Issue,High,Negative,میرا ریفنڈ ابھی تک نہیں آیا
+Billing Issue,High,Negative,پیسے کٹ گئے مگر آرڈر نہیں ہوا
+Billing Issue,High,Negative,You billed me for something I never bought.
+Billing Issue,High,Negative,You keep taking money out every month although I left.
+Billing Issue,High,Negative,Money was deducted {when} but my order does not exist in the system.
+Billing Issue,High,Negative,I got charged for {n} items and only received one.
+Billing Issue,High,Negative,{amount} disappeared from my card and I have no idea why.
+Billing Issue,High,Negative,My refund came back {amount} short.
+Billing Issue,High,Negative,I was told I'd get my money back within {n} days. That was a month ago.
+Billing Issue,High,Negative,You charged the old card I asked you to remove.
+Billing Issue,High,Negative,I never agreed to a renewal. Give me back my {amount}.
+Billing Issue,High,Negative,My [{plan}] renewed at a higher price without notice.
+Billing Issue,High,Negative,The deposit of {amount} was never returned.
+Billing Issue,High,Negative,I paid for the [{plan}] and nothing was activated.
+Billing Issue,High,Negative,"Paid twice by mistake, please return one payment of {amount}."
+Billing Issue,High,Negative,"I'd like a refund for order {order}, the item was never sent."
+Billing Issue,High,Negative,Requesting a refund for the [{item}] I sent back.
+Billing Issue,High,Negative,please refund {amount}
+Billing Issue,High,Negative,give me my money back
+Billing Issue,High,Negative,wrong amount charged
+Billing Issue,High,Negative,you took money twice
+Billing Issue,Urgent,Negative,unauthorized charge of {amount}
+Billing Issue,High,Negative,My voucher for {percent}% off was ignored and I paid the full price.
+Billing Issue,High,Negative,"I paid extra for priority support and never got it, I want that money refunded."
+Billing Issue,High,Negative,Your driver cancelled and I was still charged {amount}.
+Billing Issue,High,Negative,The hotel was charged to my card twice.
+Billing Issue,High,Negative,The payment page crashed and took {amount} anyway.
+Billing Issue,High,Negative,"I was charged while the app was showing an error, order {order} never went through."
+Billing Issue,Medium,Negative,I'm being charged for {n} users but we only have two.
+Billing Issue,Medium,Negative,The price at checkout is different from the price on the product page.
+Billing Issue,Medium,Negative,The service fee on this bill makes no sense.
+Billing Issue,Medium,Negative,Every month the bill is a different amount and nobody can tell me why.
+Billing Issue,Medium,Negative,My card was declined three times for the [{plan}] and there is plenty of money on it.
+Billing Issue,Medium,Negative,My invoice shows a plan I don't have.
+Billing Issue,Medium,Neutral,What is this charge of {amount} for?
+Billing Issue,Medium,Neutral,Can you explain the charges on my last bill?
+Billing Issue,Medium,Neutral,Please send the invoice for {month}.
+Billing Issue,Medium,Neutral,I haven't got my {month} invoice yet.
+Billing Issue,Medium,Neutral,The invoice should be addressed to my company.
+Billing Issue,Medium,Neutral,We need a VAT invoice for order {order}.
+Billing Issue,Medium,Neutral,Please send a payment receipt to our accounts department.
+Billing Issue,Medium,Neutral,"Please cancel my [{plan}], I don't need it any more."
+Billing Issue,Medium,Neutral,I want to end my [{plan}].
+Billing Issue,Medium,Neutral,I'd like to stop my [{plan}] from next month.
+Billing Issue,Medium,Neutral,How do I turn off automatic renewal?
+Billing Issue,Medium,Neutral,How do I switch from the [{plan}] to a cheaper one?
+Billing Issue,Medium,Neutral,How do I upgrade to the [{plan}] and pay only the difference?
+Billing Issue,Medium,Neutral,Can I change my billing date to the first of the month?
+Billing Issue,Medium,Neutral,Can I pay for the [{plan}] by bank transfer?
+Billing Issue,Medium,Neutral,I'd like to change the card used for my [{plan}].
+Billing Issue,Medium,Neutral,Has my payment for order {order} gone through?
+Billing Issue,Medium,Neutral,When will I be billed for the [{plan}]?
+Billing Issue,Medium,Neutral,Is my [{plan}] going to renew in {month}?
+Billing Issue,Medium,Neutral,"Our purchase order number is missing on the invoice, can you add it?"
+Billing Issue,Medium,Neutral,"I paid {amount} {when}, please confirm."
+Billing Issue,Medium,Neutral,billing question
+Billing Issue,Medium,Neutral,need receipt
+Billing Issue,Medium,Neutral,unsubscribe me from the [{plan}] please
+Billing Issue,Medium,Neutral,Where do I see my payment history?
+Billing Issue,Medium,Neutral,Can you tell me when my last payment was made?
+Billing Issue,Medium,Neutral,Is the invoice emailed or do I download it?
+Billing Issue,Urgent,Negative,"Stop the payment right now, I entered {amount} instead of ten!"
+Billing Issue,Urgent,Negative,"My account was emptied through your app, {amount} is gone. Freeze it now!"
+Billing Issue,Urgent,Negative,"Please reverse this charge today, my account is overdrawn because of you. Urgent!"
+Billing Issue,High,Negative,mujh se double charge kiya gaya hai
+Billing Issue,High,Negative,paise wapis chahiye
+Billing Issue,High,Negative,"account se {amount} kat gaye, koi order nahi kiya tha"
+Billing Issue,Medium,Neutral,bill ki copy chahiye
+Billing Issue,Medium,Neutral,apna [{plan}] band karwana hai
+Billing Issue,High,Negative,مجھ سے زیادہ پیسے لیے گئے ہیں
+Billing Issue,Medium,Neutral,مجھے رسید چاہیے
+Billing Issue,Medium,Neutral,میں اپنی سبسکرپشن ختم کرنا چاہتا ہوں
+Billing Issue,High,Negative,"Oh lovely, another {amount} gone from my card for nothing."
+Billing Issue,High,Negative,"Great, billed twice again. Third month in a row."
+Billing Issue,High,Negative,My [{plan}] was cancelled in {month} and I'm still being billed.
+Billing Issue,High,Negative,You advertised {amount} but took more from my card.
+Billing Issue,High,Negative,I got a bill for a service I never used.
+Billing Issue,High,Negative,My money is gone and the booking doesn't exist.
+Billing Issue,High,Negative,I sent the [{item}] back and you still haven't returned my money.
+Billing Issue,High,Negative,I'm still waiting for my refund.
+Billing Issue,High,Negative,still no refund
+Billing Issue,High,Negative,double charge
+Billing Issue,High,Negative,money deducted but no ticket
+Billing Issue,High,Negative,"Payment taken, nothing delivered. I want it back."
+Billing Issue,Medium,Neutral,"Hope you are well. I'm writing about invoice {order}, there is a mistake in the address."
+Billing Issue,Medium,Neutral,"Good morning, please find out why we were billed on the 3rd instead of the 1st."
+Billing Issue,Medium,Neutral,My invoice for {month} is missing.
+Billing Issue,Medium,Neutral,The invoice for {month} has not reached us.
+Billing Issue,Medium,Neutral,I can't find the invoice for order {order}.
+Billing Issue,Medium,Neutral,Can you change the billing address on my account?
+Billing Issue,Medium,Neutral,Can I get a refund if I cancel today?
+Billing Issue,Medium,Neutral,Can you check whether my payment arrived? I paid from my husband's account.
+Billing Issue,Medium,Neutral,Can I move my [{plan}] to another email?
+Billing Issue,Medium,Neutral,Could you split the bill across two cards?
+Billing Issue,Medium,Neutral,"My company card changed, please update it for the [{plan}]."
+Billing Issue,Medium,Neutral,Downgrade me to the [{plan}] please.
+Billing Issue,Medium,Neutral,Upgrade my account to the [{plan}] please.
+Billing Issue,Medium,Neutral,Do I still get billed if I pause my [{plan}]?
+Billing Issue,Medium,Neutral,I would like to know the breakdown of the {amount} on my statement.
+Billing Issue,Medium,Neutral,I'd like to end my contract at the end of {month}.
+Billing Issue,Medium,Negative,My card gets rejected at payment even though it is valid.
+Billing Issue,Medium,Negative,I was quoted {amount} and the bill says something else.
+Billing Issue,Medium,Neutral,What date do you bill the [{plan}] each month?
+Billing Issue,Medium,Neutral,Can I see all my past invoices in one place?
+Billing Issue,High,Negative,I was charged twice.
+Billing Issue,High,Negative,I want a refund.
+Billing Issue,High,Negative,I need a refund for my last order.
+Billing Issue,High,Negative,I have been overcharged.
+Billing Issue,High,Negative,You charged me the wrong amount.
+Billing Issue,High,Negative,I got charged after cancelling.
+Billing Issue,High,Negative,My refund has not arrived.
+Billing Issue,High,Negative,I was billed for a month I didn't use.
+Billing Issue,High,Negative,Money left my account but I got no booking.
+Billing Issue,High,Negative,"Money deducted from my bank, order not placed."
+Billing Issue,High,Negative,I still see monthly charges from you although I closed everything.
+Billing Issue,High,Negative,"I paid for express shipping and it arrived late, refund the difference."
+Billing Issue,Medium,Negative,The bill is higher than last month and I didn't change anything.
+Billing Issue,Medium,Negative,The price I paid is not the price you showed me.
+Billing Issue,Medium,Neutral,Please cancel my subscription.
+Billing Issue,Medium,Neutral,How do I update my credit card?
+Billing Issue,Medium,Neutral,How do I cancel the renewal?
+Billing Issue,Medium,Neutral,How can I get a refund?
+Billing Issue,Medium,Neutral,How can I move from the [{plan}] to a smaller one?
+Billing Issue,Medium,Neutral,I'd like to end my subscription.
+Billing Issue,Medium,Neutral,"I bought the wrong plan, can I swap it?"
+Billing Issue,Medium,Neutral,I need the receipt.
+Billing Issue,Medium,Neutral,Can I split the payment into two parts?
+Billing Issue,Medium,Neutral,Can I change how I pay for my [{plan}]?
+Billing Issue,Medium,Neutral,When was I last billed?
+Billing Issue,High,Negative,پیسے واپس کریں
+Billing Issue,High,Negative,رقم کٹ گئی لیکن بکنگ نہیں ہوئی
+Billing Issue,Medium,Neutral,انوائس بھیج دیں
+Billing Issue,Medium,Neutral,سبسکرپشن کیسے ختم کروں؟
+Billing Issue,High,Negative,refund kab milega? {n} din ho gaye hain
+Billing Issue,High,Negative,galat amount charge hui hai
+Billing Issue,High,Negative,There's a payment going to you every month and I don't know what for.
+Billing Issue,High,Negative,You advertised one price and took another.
+Billing Issue,High,Negative,{n} payments left my account for one order.
+Billing Issue,High,Negative,There is a cancellation fee nobody told me about.
+Billing Issue,High,Negative,My money is still with you although I sent everything back a month ago.
+Billing Issue,High,Negative,"Two identical payments on the same day, I bought one thing."
+Billing Issue,High,Negative,My profile still says trial although I bought the [{plan}].
+Billing Issue,High,Negative,I bought the [{plan}] on Sunday but it isn't active.
+Billing Issue,High,Negative,I cancelled in time and was still billed {amount}.
+Billing Issue,High,Negative,app ne do dafa paise kaat liye
+Billing Issue,High,Negative,bina pooche paise kaat liye
+Billing Issue,High,Negative,رقم واپس کریں
+Billing Issue,Medium,Neutral,Can I pay half now and half later?
+Billing Issue,Medium,Neutral,Is it possible to pay in parts?
+Billing Issue,Medium,Neutral,Can the receipt show our tax number?
+Billing Issue,Medium,Neutral,How do I go back to the cheaper plan?
+Billing Issue,Medium,Neutral,I'm moving abroad and need to end my [{plan}] before {month}.
+Billing Issue,Medium,Neutral,Accounts is asking for the tax invoice from {month}.
+Billing Issue,Medium,Neutral,pichle mahine ki receipt chahiye
+Billing Issue,Medium,Negative,The invoice has my old address again.
+Billing Issue,High,Negative,{amount} was taken on the 3rd and another {amount} on the 5th.
+Billing Issue,High,Negative,"You charged {n} seats at {amount} each, we have 4."
+Billing Issue,Medium,Neutral,Is the {amount} price per month or per year? We were billed for 12 months.
+Billing Issue,High,Negative,The invoice says {n} hours but you worked 2.
+General Inquiry,Low,Neutral,Do you ship to {country}?
+General Inquiry,Low,Neutral,What are your opening hours?
+General Inquiry,Low,Neutral,How do I change my email address?
+General Inquiry,Low,Neutral,How can I reset my password?
+General Inquiry,Low,Neutral,Is there a mobile app for {os}?
+General Inquiry,Low,Neutral,How much does the [{plan}] cost?
+General Inquiry,Low,Neutral,What is the difference between the [{plan}] and the free plan?
+General Inquiry,Low,Neutral,Where can I find the user guide?
+General Inquiry,Low,Neutral,Do you offer student discounts?
+General Inquiry,Low,Neutral,Can I use one account on two devices?
+General Inquiry,Low,Neutral,Which payment methods do you accept?
+General Inquiry,Low,Neutral,Is my data stored in the EU?
+General Inquiry,Low,Neutral,How do I delete my account?
+General Inquiry,Low,Neutral,Does the [{item}] come in blue?
+General Inquiry,Low,Neutral,What size should I order for a {n} month old baby?
+General Inquiry,Low,Neutral,How long does delivery take to {city}?
+General Inquiry,Low,Neutral,I have a question about my account.
+General Inquiry,Low,Neutral,Could someone call me back?
+General Inquiry,Low,Neutral,I'd like to talk to someone in sales.
+General Inquiry,Low,Neutral,Can I get a demo for my team of {n}?
+General Inquiry,Low,Neutral,How do I invite a colleague to the [{feature}]?
+General Inquiry,Low,Neutral,How does the [{feature}] work?
+General Inquiry,Low,Neutral,Can someone explain how to use the [{feature}]?
+General Inquiry,Low,Neutral,Where do I find the [{feature}]?
+General Inquiry,Low,Neutral,Do you have an office in {city}?
+General Inquiry,Low,Neutral,Is the [{feature}] included in the free version?
+General Inquiry,Low,Neutral,Do you have an affiliate program?
+General Inquiry,Low,Neutral,help
+General Inquiry,Low,Neutral,I need help
+General Inquiry,Low,Neutral,Can you help me please?
+General Inquiry,Low,Neutral,"Hi, I have a question"
+General Inquiry,Low,Neutral,How do I unsubscribe from your newsletter?
+General Inquiry,Low,Neutral,I got an email saying I won a gift card from your store. Is it real?
+General Inquiry,Low,Neutral,Is this offer for {percent}% off genuine? I saw it on Facebook.
+General Inquiry,Low,Neutral,Is the {percent}% off sale still running?
+General Inquiry,Low,Neutral,Do you give a discount if I buy {n} of the [{item}]?
+General Inquiry,Low,Neutral,Does the [{feature}] work with {os}?
+General Inquiry,Low,Neutral,What happens to my files if I close my account?
+General Inquiry,Low,Neutral,Is there a limit on the number of projects?
+General Inquiry,Low,Neutral,How do I change the language to {language}?
+General Inquiry,Low,Neutral,Can I transfer my account to someone else?
+General Inquiry,Low,Neutral,how to add a new user
+General Inquiry,Low,Neutral,how do i turn off notifications
+General Inquiry,Low,Neutral,Is the [{item}] back in stock soon?
+General Inquiry,Low,Neutral,Can I return the [{item}] if it doesn't fit?
+General Inquiry,Low,Neutral,What material is the [{item}] made of?
+General Inquiry,Low,Neutral,Do I need an account to place an order?
+General Inquiry,Low,Neutral,Which browsers do you support?
+General Inquiry,Low,Neutral,"My daughter is {n}, is she old enough to have her own account?"
+General Inquiry,Medium,Neutral,Where is my order {order}?
+General Inquiry,Medium,Neutral,Can I change the delivery address for order {order}?
+General Inquiry,Medium,Neutral,My order {order} was supposed to arrive yesterday. Any update?
+General Inquiry,Medium,Neutral,How do I contact a human? The bot doesn't understand me.
+General Inquiry,Medium,Negative,My parcel still hasn't arrived and nobody replies.
+General Inquiry,Medium,Negative,"The [{item}] arrived damaged, the box was open."
+General Inquiry,Medium,Negative,I received the wrong [{item}]. I ordered a medium and got a large.
+General Inquiry,Medium,Negative,Rude staff on the phone {when}. Very disappointed.
+General Inquiry,Medium,Negative,"Terrible customer service, I have been waiting for a reply for {n} days."
+General Inquiry,Medium,Negative,I keep getting your marketing emails even though I unsubscribed.
+General Inquiry,Medium,Negative,Worst app ever.
+General Inquiry,Medium,Negative,Very disappointed with the quality of the [{item}].
+General Inquiry,Medium,Negative,I regret buying this [{item}].
+General Inquiry,Medium,Negative,Too many ads. It was much better before.
+General Inquiry,Medium,Negative,Not worth the money.
+General Inquiry,Medium,Negative,"The new design is confusing, I can't find anything."
+General Inquiry,Medium,Negative,Waste of time.
+General Inquiry,Medium,Negative,I expected better from you.
+General Inquiry,Medium,Negative,I'm not happy with the service at all.
+General Inquiry,Medium,Negative,Nobody answers the phone and emails are ignored.
+General Inquiry,Medium,Negative,It used to be a good service. Now it is rubbish.
+General Inquiry,Medium,Negative,The courier threw the [{item}] over the gate.
+General Inquiry,Medium,Negative,Never shopping here again.
+General Inquiry,Medium,Negative,I have explained the same thing to {n} different agents and still no answer.
+General Inquiry,Low,Positive,"Great app, very easy to use."
+General Inquiry,Low,Positive,I love this app!
+General Inquiry,Low,Positive,"The new [{feature}] is fantastic, well done."
+General Inquiry,Low,Positive,"Excellent service, my order came a day early."
+General Inquiry,Low,Positive,Your support agent {name} was so helpful {when}. Thank you!
+General Inquiry,Low,Positive,"Best [{item}] I have ever bought. Soft, light and fits perfectly."
+General Inquiry,Low,Positive,Five stars. Fast delivery and good quality.
+General Inquiry,Low,Positive,"Just wanted to say thanks, the last update fixed all my problems."
+General Inquiry,Low,Positive,"Really happy with my purchase, will buy again."
+General Inquiry,Low,Positive,I've been using this for {n} months and it has changed how I work.
+General Inquiry,Low,Positive,The [{feature}] is so smooth now. Nice work team.
+General Inquiry,Low,Positive,good app
+General Inquiry,Low,Positive,Amazing!
+General Inquiry,Low,Positive,Love it ❤️
+General Inquiry,Low,Positive,"Simple, fast and does exactly what I need."
+General Inquiry,Low,Positive,My kids love the [{item}].
+General Inquiry,Low,Positive,"No complaints, everything works perfectly."
+General Inquiry,Low,Positive,Not a single crash since I installed it. Very solid.
+General Inquiry,Low,Positive,I had a problem with the [{feature}] and {name} solved it in five minutes. Brilliant.
+General Inquiry,Low,Positive,"Congratulations on the launch, the [{feature}] looks great!"
+General Inquiry,Low,Positive,Superb. Keep it up!
+General Inquiry,Low,Neutral,"It's okay, does the job."
+General Inquiry,Low,Neutral,"Average product, nothing special."
+General Inquiry,Low,Neutral,The app is fine but I don't use it much.
+General Inquiry,Low,Neutral,Decent quality for the price.
+General Inquiry,Low,Positive,"bohat achi app hai, shukriya"
+General Inquiry,Low,Positive,"zabardast service, delivery bhi time pe hui"
+General Inquiry,Medium,Negative,"ghatiya service, koi jawab nahi deta"
+General Inquiry,Medium,Neutral,mera order {order} kahan hai?
+General Inquiry,Low,Neutral,delivery kab tak hogi?
+General Inquiry,Low,Neutral,kya aap {city} mein deliver karte hain?
+General Inquiry,Low,Neutral,کیا آپ لاہور میں ڈیلیوری کرتے ہیں؟
+General Inquiry,Low,Positive,زبردست ایپ ہے
+General Inquiry,Medium,Negative,سروس بہت خراب ہے، کوئی جواب نہیں دیتا
+General Inquiry,Low,Neutral,"I saw your ad on {link}, are you the official store?"
+General Inquiry,Low,Neutral,Is {link} your real website?
+General Inquiry,Medium,Negative,"Someone is using your name to scam people, look at {link}"
+General Inquiry,Medium,Negative,I received a suspicious text with this link: {link}. Is it from you?
+General Inquiry,Medium,Negative,Please stop sending me promotional messages.
+General Inquiry,Medium,Negative,Take me off your marketing list. I never signed up for offers.
+General Inquiry,Medium,Negative,Your sales team calls me every day about discounts. Please stop.
+General Inquiry,Low,Neutral,Does the flash sale include the [{item}]?
+General Inquiry,Low,Neutral,"I have a gift card, can I use it for the [{item}]?"
+General Inquiry,Low,Neutral,Are the free samples still available?
+General Inquiry,Low,Neutral,What does the free trial include?
+General Inquiry,Low,Neutral,Can I win the prize draw if I live in {country}?
+General Inquiry,Medium,Negative,Still waiting. It has been {n} days and no reply.
+General Inquiry,Medium,Negative,No answer to my last {n} emails.
+General Inquiry,Medium,Negative,I called three times and was put on hold every time.
+General Inquiry,Medium,Negative,You promised to call me back {when}. Nobody did.
+General Inquiry,Medium,Negative,Your support is a joke.
+General Inquiry,Medium,Negative,The agent was unhelpful and hung up.
+General Inquiry,Medium,Negative,I was treated very badly in your {city} branch.
+General Inquiry,Medium,Negative,My order came with an item missing.
+General Inquiry,Medium,Negative,The [{item}] broke after two days.
+General Inquiry,Medium,Negative,The [{item}] looks nothing like the photo.
+General Inquiry,Medium,Negative,The [{item}] is too small although I followed the size chart.
+General Inquiry,Medium,Negative,The [{item}] smells of plastic.
+General Inquiry,Medium,Negative,"Cheap material, the colour faded after one wash."
+General Inquiry,Medium,Negative,The food was cold when it arrived.
+General Inquiry,Medium,Negative,Delivery took {n} days instead of two.
+General Inquiry,Medium,Negative,Order {order} still not here.
+General Inquiry,Medium,Negative,package never arrived
+General Inquiry,Medium,Negative,where is my parcel??
+General Inquiry,Medium,Negative,very bad experience
+General Inquiry,Medium,Negative,this is unacceptable
+General Inquiry,Medium,Negative,so disappointed
+General Inquiry,Medium,Negative,bad service
+General Inquiry,Medium,Negative,Awful. Would not recommend to anyone.
+General Inquiry,Medium,Negative,I want to make a complaint about your driver.
+General Inquiry,Medium,Negative,The new version is worse than the old one.
+General Inquiry,Medium,Negative,Your terms are impossible to understand.
+General Inquiry,Medium,Negative,Overpriced for what it is.
+General Inquiry,Medium,Neutral,Can someone tell me the status of order {order}?
+General Inquiry,Medium,Neutral,Has order {order} been shipped yet?
+General Inquiry,Medium,Neutral,I need to change the size on order {order} before it ships.
+General Inquiry,Medium,Neutral,"I entered the wrong address, can you change it?"
+General Inquiry,Medium,Neutral,"I need this by Friday, is that possible?"
+General Inquiry,Medium,Neutral,Could you please call me about my order?
+General Inquiry,Low,Neutral,Do you deliver on weekends?
+General Inquiry,Low,Neutral,Do you deliver outside {city}?
+General Inquiry,Low,Neutral,Do you accept cash on delivery?
+General Inquiry,Low,Neutral,Do you accept [{wallet}]?
+General Inquiry,Low,Neutral,Do you have this in size medium?
+General Inquiry,Low,Neutral,Do you repair the [{item}] as well?
+General Inquiry,Low,Neutral,Do you have a phone number I can call?
+General Inquiry,Low,Neutral,Is there a warranty on the [{item}]?
+General Inquiry,Low,Neutral,Is the [{item}] suitable for a {n} year old?
+General Inquiry,Low,Neutral,Is the [{item}] machine washable?
+General Inquiry,Low,Neutral,Is there a shop in {city} where I can try it?
+General Inquiry,Low,Neutral,Is it safe to store passwords in the [{feature}]?
+General Inquiry,Low,Neutral,Is training available for new staff?
+General Inquiry,Low,Neutral,Can I order by phone?
+General Inquiry,Low,Neutral,Can I pick up my order myself?
+General Inquiry,Low,Neutral,Can I exchange the [{item}] for another colour?
+General Inquiry,Low,Neutral,Can I have two profiles under one email?
+General Inquiry,Low,Neutral,Can you recommend a [{item}] for a beginner?
+General Inquiry,Low,Neutral,Can you tell me more about the [{plan}]?
+General Inquiry,Low,Neutral,What is your return policy?
+General Inquiry,Low,Neutral,What is the maximum file size for the [{feature}]?
+General Inquiry,Low,Neutral,What are the requirements to become a seller?
+General Inquiry,Low,Neutral,What time do you close on Fridays?
+General Inquiry,Low,Neutral,When do new sizes come in?
+General Inquiry,Low,Neutral,Who can I speak to about a bulk order?
+General Inquiry,Low,Neutral,Where are you located?
+General Inquiry,Low,Neutral,Where can I see my saved items?
+General Inquiry,Low,Neutral,Which size is right for a height of 170 cm?
+General Inquiry,Low,Neutral,How do I connect the [{feature}] to my computer?
+General Inquiry,Low,Neutral,How do I export data from the [{feature}]?
+General Inquiry,Low,Neutral,How do I set up the [{feature}]?
+General Inquiry,Low,Neutral,How do I update my phone number?
+General Inquiry,Low,Neutral,How do I share the [{feature}] with my team?
+General Inquiry,Low,Neutral,How do I log out of all devices?
+General Inquiry,Low,Neutral,How long is the warranty?
+General Inquiry,Low,Neutral,How many people can use the [{plan}]?
+General Inquiry,Low,Neutral,How often is the [{feature}] updated?
+General Inquiry,Low,Neutral,how does this work
+General Inquiry,Low,Neutral,how to use the [{feature}]
+General Inquiry,Low,Neutral,please help
+General Inquiry,Low,Neutral,need some information
+General Inquiry,Low,Neutral,I need some help with my account.
+General Inquiry,Low,Neutral,"I don't know how to use the [{feature}], is there a video?"
+General Inquiry,Low,Neutral,"I'm new here, where do I start?"
+General Inquiry,Low,Neutral,I would like some information about your services.
+General Inquiry,Low,Neutral,"I'm thinking of buying the [{item}], is it worth it?"
+General Inquiry,Low,Neutral,Just wondering if you ship on public holidays.
+General Inquiry,Low,Neutral,"Hello, I wanted to ask about the [{plan}]."
+General Inquiry,Low,Positive,Thank you for solving my issue so quickly!
+General Inquiry,Low,Positive,"Thanks {name}, that fixed it. You are a star!"
+General Inquiry,Low,Positive,"Thank you so much for the fast delivery, my mother loved the [{item}]."
+General Inquiry,Low,Positive,Thanks to your team for the great support {when}.
+General Inquiry,Low,Positive,Big thanks to {name} for helping me with my account.
+General Inquiry,Low,Positive,The best app I've used in years.
+General Inquiry,Low,Positive,"Really well made, worth every rupee."
+General Inquiry,Low,Positive,I'm impressed with the [{feature}].
+General Inquiry,Low,Positive,I recommend you to all my friends.
+General Inquiry,Low,Positive,Everything arrived on time and in perfect condition.
+General Inquiry,Low,Positive,The [{item}] is even nicer than in the pictures.
+General Inquiry,Low,Positive,"Very satisfied, thank you."
+General Inquiry,Low,Positive,"Great job on the [{feature}], much faster than before."
+General Inquiry,Low,Positive,The new update is excellent. No more crashes!
+General Inquiry,Low,Positive,"All my issues are gone since the update, thank you."
+General Inquiry,Low,Positive,I was worried about ordering online but it was perfect.
+General Inquiry,Low,Positive,awesome
+General Inquiry,Low,Positive,perfect service
+General Inquiry,Low,Positive,very good
+General Inquiry,Low,Positive,highly recommended
+General Inquiry,Low,Positive,"nice product, fast shipping"
+General Inquiry,Low,Positive,Fantastic value for money!
+General Inquiry,Low,Positive,The staff in your {city} branch were lovely.
+General Inquiry,Low,Positive,Never had a problem in {n} years. Fantastic company.
+General Inquiry,Low,Neutral,It's fine.
+General Inquiry,Low,Neutral,Neither good nor bad.
+General Inquiry,Low,Neutral,Works as described.
+General Inquiry,Low,Neutral,"The [{item}] is ok, a bit smaller than I thought."
+General Inquiry,Low,Positive,mujhe ye app bohat pasand hai
+General Inquiry,Low,Positive,kamaal ki service hai
+General Inquiry,Medium,Negative,bohat bura tajurba raha
+General Inquiry,Medium,Negative,itni der se jawab ka intezar kar raha hoon
+General Inquiry,Medium,Negative,cheez kharab nikli
+General Inquiry,Medium,Neutral,parcel abhi tak nahi pohncha
+General Inquiry,Low,Neutral,price kya hai?
+General Inquiry,Low,Neutral,ye {item} available hai?
+General Inquiry,Low,Neutral,size chart mil sakta hai?
+General Inquiry,Low,Neutral,return ka kya tareeqa hai?
+General Inquiry,Low,Neutral,آپ کی دکان کہاں ہے؟
+General Inquiry,Low,Neutral,اس کی قیمت کیا ہے؟
+General Inquiry,Medium,Negative,میرا آرڈر ابھی تک نہیں پہنچا
+General Inquiry,Low,Positive,بہت اچھی سروس ہے، شکریہ
+General Inquiry,Low,Positive,"The [{feature}] works great, thank you!"
+General Inquiry,Low,Positive,I'm impressed with how fast the [{feature}] is.
+General Inquiry,Low,Positive,I love the [{feature}].
+General Inquiry,Low,Positive,Love the new [{feature}]!
+General Inquiry,Low,Positive,The [{feature}] is super easy to use.
+General Inquiry,Low,Positive,I really like how the [{feature}] looks now.
+General Inquiry,Low,Positive,The [{feature}] is exactly what I needed.
+General Inquiry,Low,Positive,"Very happy with the [{feature}], it saves me hours."
+General Inquiry,Low,Positive,The [{feature}] has become so much better.
+General Inquiry,Low,Positive,Kudos to whoever built the [{feature}].
+General Inquiry,Low,Positive,{name} from support was amazing.
+General Inquiry,Low,Positive,{name} was patient and kind and solved everything.
+General Inquiry,Low,Positive,Your team helped me within minutes. Thank you!
+General Inquiry,Low,Positive,"Thank you {name} for your help, everything works now."
+General Inquiry,Low,Positive,"Thanks, it works now!"
+General Inquiry,Low,Positive,Thanks for fixing the [{feature}] so fast.
+General Inquiry,Low,Positive,Thank you for replacing the [{item}] without any fuss.
+General Inquiry,Low,Positive,Thank you for the lovely handwritten note in my parcel.
+General Inquiry,Low,Positive,Just a note to say your staff are wonderful.
+General Inquiry,Low,Positive,"What a great service, I'm really pleased."
+General Inquiry,Low,Positive,What a lovely [{item}]!
+General Inquiry,Low,Positive,My wife is delighted with the [{item}].
+General Inquiry,Low,Positive,Best customer service I have ever had.
+General Inquiry,Low,Positive,Best purchase this year.
+General Inquiry,Low,Positive,I was pleasantly surprised by the quality.
+General Inquiry,Low,Positive,You have a customer for life.
+General Inquiry,Low,Positive,Keep up the good work!
+General Inquiry,Low,Positive,"Not bad at all, I like it."
+General Inquiry,Low,Positive,It never lets me down.
+General Inquiry,Low,Positive,"No problems at all, works like a charm."
+General Inquiry,Low,Positive,I have zero complaints about the [{feature}].
+General Inquiry,Low,Positive,"Runs without any errors, very stable."
+General Inquiry,Low,Positive,"Doesn't crash, doesn't lag. Love it."
+General Inquiry,Low,Positive,"This is insane, so good 🔥"
+General Inquiry,Low,Positive,wow this is really good
+General Inquiry,Low,Positive,10 out of 10
+General Inquiry,Low,Positive,⭐⭐⭐⭐⭐ great shop
+General Inquiry,Medium,Negative,⭐ terrible
+General Inquiry,Medium,Negative,"wow, three weeks and still nothing"
+General Inquiry,Medium,Negative,Wow. Just wow. What a terrible way to treat customers.
+General Inquiry,Medium,Negative,It used to be great. Now it's awful.
+General Inquiry,Medium,Negative,"I used to love this app, now I hate it."
+General Inquiry,Medium,Negative,What happened to you? The quality used to be so much better.
+General Inquiry,Medium,Negative,You lost a customer today.
+General Inquiry,Medium,Negative,I will never order from you again.
+General Inquiry,Medium,Negative,I'm fed up with your service.
+General Inquiry,Medium,Negative,Not good at all.
+General Inquiry,Medium,Negative,"Not what I expected, really poor."
+General Inquiry,Medium,Negative,Not recommended.
+General Inquiry,Medium,Negative,It is not as good as people say.
+General Inquiry,Medium,Negative,I don't like the new layout.
+General Inquiry,Medium,Negative,I hate the new design.
+General Inquiry,Medium,Negative,I waited for an hour and nobody came.
+General Inquiry,Medium,Negative,I never got an answer to my complaint.
+General Inquiry,Medium,Negative,Nobody replied to my message from last week.
+General Inquiry,Medium,Negative,The [{item}] stopped being comfortable after a week.
+General Inquiry,Medium,Negative,The [{item}] was dirty and had a hole in it.
+General Inquiry,Medium,Negative,The box was empty when I opened it.
+General Inquiry,Medium,Negative,The delivery man was rude.
+General Inquiry,Medium,Negative,My order was cancelled without any explanation.
+General Inquiry,Medium,Negative,My order {order} has not arrived.
+General Inquiry,Medium,Negative,order never came
+General Inquiry,Medium,Negative,Tracking says delivered but I have nothing.
+General Inquiry,Medium,Negative,Is this how you treat loyal customers?
+General Inquiry,Low,Neutral,How do I open the [{feature}]?
+General Inquiry,Low,Neutral,How does the [{feature}] calculate the total?
+General Inquiry,Low,Neutral,How do I turn on the [{feature}]?
+General Inquiry,Low,Neutral,How can I use the [{feature}] with two people?
+General Inquiry,Low,Neutral,How do I get started with the [{feature}]?
+General Inquiry,Low,Neutral,How secure is the [{feature}]?
+General Inquiry,Low,Neutral,Can I use the [{feature}] without an account?
+General Inquiry,Low,Neutral,Can you walk me through the [{feature}]?
+General Inquiry,Low,Neutral,Does the [{feature}] cost extra?
+General Inquiry,Low,Neutral,Does the [{plan}] include the [{feature}]?
+General Inquiry,Low,Neutral,What does the [{feature}] do?
+General Inquiry,Low,Neutral,What is the [{feature}] for?
+General Inquiry,Low,Neutral,What is your refund policy?
+General Inquiry,Low,Neutral,What are your delivery charges?
+General Inquiry,Low,Neutral,What is your address in {city}?
+General Inquiry,Low,Neutral,What countries do you deliver to?
+General Inquiry,Low,Neutral,What days are you open?
+General Inquiry,Low,Neutral,What is the best way to reach you?
+General Inquiry,Low,Neutral,What documents do I need to open an account?
+General Inquiry,Low,Neutral,Which plan is right for a team of {n}?
+General Inquiry,Low,Neutral,Are you open on Sunday?
+General Inquiry,Low,Neutral,Are there any vacancies at your {city} office?
+General Inquiry,Low,Neutral,Are your products vegan?
+General Inquiry,Low,Neutral,"I found the [{item}] on {link}, do you still sell it?"
+General Inquiry,Low,Neutral,I read {link} but I still don't understand how returns work.
+General Inquiry,Low,Neutral,Is it possible to visit your showroom?
+General Inquiry,Low,Neutral,Is it true that you are closing the {city} branch?
+General Inquiry,Low,Neutral,Is there someone I can talk to?
+General Inquiry,Low,Neutral,When do you open tomorrow?
+General Inquiry,Low,Neutral,When will the [{item}] be back in stock?
+General Inquiry,Low,Neutral,Could you tell me more about delivery?
+General Inquiry,Low,Neutral,Could you explain what the [{feature}] is for?
+General Inquiry,Low,Neutral,"I want to buy {n} pieces of the [{item}], who do I contact?"
+General Inquiry,Low,Neutral,I want to know if you have the [{item}] in black.
+General Inquiry,Low,Neutral,I'd like to know how long shipping takes.
+General Inquiry,Low,Neutral,Tell me about your warranty.
+General Inquiry,Low,Neutral,"I lost my order number, how do I track my parcel?"
+General Inquiry,Low,Neutral,"I forgot my password, what now?"
+General Inquiry,Low,Neutral,"I moved house, how do I update my address?"
+General Inquiry,Low,Neutral,unsubscribe
+General Inquiry,Low,Neutral,question
+General Inquiry,Low,Neutral,hello can someone help me
+General Inquiry,Low,Neutral,any update?
+General Inquiry,Low,Neutral,What are your business hours?
+General Inquiry,Low,Neutral,What are your prices?
+General Inquiry,Low,Neutral,What payment methods can I use?
+General Inquiry,Low,Neutral,What is included in the [{plan}]?
+General Inquiry,Low,Neutral,Which plans do you have?
+General Inquiry,Low,Neutral,Which countries do you ship to?
+General Inquiry,Low,Neutral,Is my personal data safe with you?
+General Inquiry,Low,Neutral,Is there a discount for students?
+General Inquiry,Low,Neutral,Is there a branch near me?
+General Inquiry,Low,Neutral,How can I contact support?
+General Inquiry,Low,Neutral,How can I track my order?
+General Inquiry,Low,Neutral,How do I create an account?
+General Inquiry,Low,Neutral,How do I add another user?
+General Inquiry,Low,Neutral,How do I place an order?
+General Inquiry,Low,Neutral,Do you have a store in {city}?
+General Inquiry,Low,Neutral,Do you support {os}?
+General Inquiry,Low,Neutral,Do you ship internationally?
+General Inquiry,Low,Neutral,Can I speak to a manager?
+General Inquiry,Low,Neutral,Can you help me with something?
+General Inquiry,Low,Neutral,Could you give me some details about the [{item}]?
+General Inquiry,Low,Neutral,need help please
+General Inquiry,Low,Neutral,I need some details about your service.
+General Inquiry,Low,Neutral,Please call me.
+General Inquiry,Low,Neutral,Please send me your price list.
+General Inquiry,Medium,Negative,My order hasn't arrived.
+General Inquiry,Medium,Negative,I still haven't received my order.
+General Inquiry,Medium,Negative,I received a damaged product.
+General Inquiry,Medium,Negative,The [{item}] is defective.
+General Inquiry,Medium,Negative,This is the worst app ever.
+General Inquiry,Medium,Negative,This is the worst service I have ever had.
+General Inquiry,Medium,Negative,Your customer service is terrible.
+General Inquiry,Medium,Negative,"Horrible experience, stay away."
+General Inquiry,Medium,Negative,Pathetic service.
+General Inquiry,Medium,Negative,You people never answer.
+General Inquiry,Medium,Negative,You ignored my last {n} messages.
+General Inquiry,Medium,Negative,No reply for {n} days.
+General Inquiry,Medium,Negative,I am very angry about how I was treated.
+General Inquiry,Medium,Negative,I am not satisfied with the product.
+General Inquiry,Medium,Negative,I don't recommend this at all.
+General Inquiry,Medium,Negative,"Poor quality, fell apart in a week."
+General Inquiry,Medium,Negative,0 out of 10
+General Inquiry,Medium,Negative,1 star
+General Inquiry,Medium,Negative,Useless.
+General Inquiry,Medium,Negative,Terrible!
+General Inquiry,Medium,Negative,Disappointed.
+General Inquiry,Low,Positive,Thank you for the great service!
+General Inquiry,Low,Positive,Thank you for fixing my problem.
+General Inquiry,Low,Positive,"Thank you for helping me, really appreciate it."
+General Inquiry,Low,Positive,"Thanks for the quick reply, my problem is solved."
+General Inquiry,Low,Positive,Thanks to {name} my issue got solved today.
+General Inquiry,Low,Positive,Thanks for making such a useful app.
+General Inquiry,Low,Positive,Your app is amazing.
+General Inquiry,Low,Positive,"Your app is so good, I use it every day."
+General Inquiry,Low,Positive,Your team is the best.
+General Inquiry,Low,Positive,"Your team is wonderful, please tell {name} thank you."
+General Inquiry,Low,Positive,You guys are awesome.
+General Inquiry,Low,Positive,This is the best app ever.
+General Inquiry,Low,Positive,This is great!
+General Inquiry,Low,Positive,The product is excellent.
+General Inquiry,Low,Positive,The app is very useful and easy.
+General Inquiry,Low,Positive,The app has never let me down.
+General Inquiry,Low,Positive,The service was quick and friendly.
+General Inquiry,Low,Positive,Everything is perfect.
+General Inquiry,Low,Positive,Excellent!
+General Inquiry,Low,Positive,Brilliant app.
+General Inquiry,Low,Positive,"Wow, great job!"
+General Inquiry,Low,Positive,Very helpful staff.
+General Inquiry,Low,Positive,So happy with this!
+General Inquiry,Low,Positive,I am so pleased with my order.
+General Inquiry,Low,Positive,I like it.
+General Inquiry,Low,Positive,I really enjoy using this.
+General Inquiry,Low,Positive,I will definitely order again.
+General Inquiry,Low,Positive,It works perfectly.
+General Inquiry,Low,Positive,It is fast and never crashes.
+General Inquiry,Low,Positive,"Good job on fixing the [{feature}], it works now."
+General Inquiry,Low,Positive,10/10
+General Inquiry,Low,Positive,5 stars
+General Inquiry,Low,Positive,bohat acha kaam kar rahe hain aap log
+General Inquiry,Low,Positive,ye app bohat zabardast hai
+General Inquiry,Low,Positive,بہت عمدہ، مجھے پسند آیا
+General Inquiry,Medium,Negative,بہت بری سروس، دوبارہ آرڈر نہیں کروں گا
+General Inquiry,Medium,Negative,چیز خراب نکلی
+General Inquiry,Low,Neutral,کیا یہ دستیاب ہے؟
+General Inquiry,Low,Neutral,آپ کے اوقات کار کیا ہیں؟
+General Inquiry,Low,Neutral,Is the {percent}% discount for everyone?
+General Inquiry,Low,Neutral,Does the coupon {promo} still work?
+General Inquiry,Low,Neutral,Is your sale also valid in {city}?
+General Inquiry,Medium,Negative,"I got {n} promotional emails from you this week, please stop."
+General Inquiry,Medium,Negative,"I don't want any more offers from you, delete my number."
+General Inquiry,Low,Neutral,Is this message from you? It asks me to pay at {link}
+General Inquiry,Low,Neutral,"I got a text from you about winning a {prize}, is that true?"
+General Inquiry,Low,Neutral,Why does the app need access to my location?
+General Inquiry,Low,Neutral,Why do you need my phone number?
+General Inquiry,Low,Neutral,Why do I have to enter my date of birth?
+General Inquiry,Low,Neutral,What do you do with my data?
+General Inquiry,Low,Neutral,Who can see my profile?
+General Inquiry,Low,Positive,"I love [{new}], thank you for adding it."
+General Inquiry,Low,Positive,"[{new}] works perfectly, thanks!"
+General Inquiry,Low,Positive,So glad you finally added [{new}]!
+General Inquiry,Low,Neutral,How do I turn on [{new}]?
+General Inquiry,Low,Neutral,Do you have [{new}]?
+General Inquiry,Low,Neutral,Where do I find [{new}]?
+General Inquiry,Medium,Negative,"The price went up again, this is getting too expensive."
+General Inquiry,Medium,Negative,Why is everything so expensive now?
+General Inquiry,Medium,Negative,Good product but the delivery took far too long.
+General Inquiry,Medium,Negative,"Nice shop, shame about the slow delivery."
+General Inquiry,Medium,Negative,The [{item}] sags after two weeks.
+General Inquiry,Medium,Negative,The [{item}] came with a torn corner and one part missing.
+General Inquiry,Medium,Negative,The colour of the [{item}] is nothing like the picture.
+General Inquiry,Medium,Negative,The doctor cancelled my appointment ten minutes before.
+General Inquiry,Medium,Negative,I waited all day and nobody showed up.
+General Inquiry,Medium,Negative,Your chat agent keeps sending me the same answer.
+General Inquiry,Medium,Negative,zero stars
+General Inquiry,Medium,Negative,If I could give no stars I would.
+General Inquiry,Medium,Negative,Third message from me and still silence.
+General Inquiry,Medium,Negative,Your colleague hung up on me.
+General Inquiry,Medium,Negative,Can someone competent please deal with this?
+General Inquiry,Medium,Negative,I'm tired of copy-paste answers.
+General Inquiry,Medium,Negative,kapra bekar hai
+General Inquiry,Low,Positive,Whoever made the [{feature}] deserves a raise.
+General Inquiry,Low,Positive,"Shoutout to {name}, stayed on the phone until it was sorted."
+General Inquiry,Low,Positive,The driver was polite and the food was hot.
+General Inquiry,Low,Positive,Finally an app my parents can use.
+General Inquiry,Low,Positive,Would recommend to every small business.
+General Inquiry,Low,Positive,Did not expect much but this is the best thing I bought this year.
+General Inquiry,Low,Positive,The packaging was so cute!
+General Inquiry,Low,Positive,"service achi hai, rider time pe aya"
+General Inquiry,Low,Neutral,Do you do gift wrapping?
+General Inquiry,Low,Neutral,Which courier do you use?
+General Inquiry,Low,Neutral,Is your meat halal?
+General Inquiry,Low,Neutral,Is there parking near your shop?
+General Inquiry,Low,Neutral,Can my brother collect the parcel for me?
+General Inquiry,Low,Neutral,Do I have to be home for the delivery?
+General Inquiry,Low,Neutral,How many years of warranty do I get?
+General Inquiry,Low,Neutral,What's the minimum age to sign up?
+General Inquiry,Low,Neutral,How do I become a driver for you?
+General Inquiry,Low,Neutral,Where are your clothes made?
+General Inquiry,Low,Neutral,Are you open over the holidays?
+General Inquiry,Low,Neutral,cash on delivery hai?
+General Inquiry,Low,Neutral,"Not the best, not the worst."
+General Inquiry,Low,Neutral,It's alright I guess.
+General Inquiry,Low,Neutral,Does the [{item}] come in size 38?
+General Inquiry,Low,Neutral,Is the [{item}] 120 x 60 cm?
+General Inquiry,Low,Neutral,Can I collect it at 5 pm on Friday?
+General Inquiry,Low,Neutral,Do you have {n} of these in stock?
+General Inquiry,Medium,Negative,I've called {n} times in 2 days and nobody picked up.
+General Inquiry,Medium,Negative,It took {n} days and 6 emails to get an answer.
+General Inquiry,Low,Positive,"Ordered at 9, delivered by 11. Superb!"
+General Inquiry,Low,Positive,{n} orders so far and not one mistake.
+General Inquiry,Medium,Negative,My order was supposed to come last week and I still have nothing.
+General Inquiry,Medium,Negative,Order {order} was supposed to be here by Friday and I still have nothing.
+General Inquiry,Medium,Negative,Order {order} should have been here three days ago.
+General Inquiry,Medium,Negative,The delivery is {n} days late and nobody tells me why.
+General Inquiry,Medium,Negative,The delivery is late again.
+General Inquiry,Medium,Negative,Nothing has come yet and the tracking has not moved for {n} days.
+General Inquiry,Medium,Negative,My package is {n} days overdue.
+General Inquiry,Medium,Negative,It was supposed to be here by the weekend. Still no sign of it.
+General Inquiry,Medium,Negative,I ordered {n} days ago and nothing has come.
+General Inquiry,Medium,Neutral,When will order {order} get here?
+General Inquiry,Medium,Neutral,Is there a delay with order {order}?
+General Inquiry,Medium,Neutral,"Order {order} was due yesterday, do you know where it is?"
+Spam,,,Congratulations! You have been selected to win a free {prize}. Click here to claim: {url}
+Spam,,,You have WON {big}! Reply with your bank details to receive your prize.
+Spam,,,Make {amount} a day working from home. No experience needed. {url}
+Spam,,,"Get instant loan approval in 5 minutes, no documents required. Call {phone}"
+Spam,,,We can rank your website #1 on Google. Get a free SEO audit today.
+Spam,,,I was looking at your website and noticed a few SEO errors. We can fix them at an affordable price.
+Spam,,,"Buy 10,000 real Instagram followers for only {amount}. {url}"
+Spam,,,FLASH SALE! {percent}% off everything this weekend only. Shop now at {url}
+Spam,,,"Mega Sale is LIVE 🔥 up to {percent}% off on all {items}. Hurry, offer ends tonight!"
+Spam,,,"Dear customer, our new summer collection is here. Visit our store and get {percent}% off."
+Spam,,,"Invest in Bitcoin today and double your money in 7 days, guaranteed."
+Spam,,,"Crypto signals group, 95% win rate. Join our Telegram {url}"
+Spam,,,Your account has been suspended. Verify your identity within 24 hours: {url}
+Spam,,,You have an unpaid customs fee of {amount} for your parcel. Pay now: {url}
+Spam,,,"Cheap medicine online, no prescription needed. {url}"
+Spam,,,Earn money by watching ads! Sign up with code {promo} and get {amount} bonus.
+Spam,,,"Best online casino, 200% welcome bonus on your first deposit. {url}"
+Spam,,,"Want to grow your business? We provide web design, SEO and social media marketing at low cost."
+Spam,,,Looking for a reliable software development partner? Our team of 50 developers can help. Let's schedule a call.
+Spam,,,Buy one get one free on all pizzas this Friday! Order at {url} or call {phone}.
+Spam,,,Introducing our new range of {items}. Free shipping on orders over {amount}. Reply STOP to opt out.
+Spam,,,Last chance! Register for our free webinar on digital marketing before seats run out.
+Spam,,,Follow our page and share this post to win a {prize}!
+Spam,,,"Check out my YouTube channel and subscribe, thanks {url}"
+Spam,,,Nice app! Get free coins and gems here {url}
+Spam,,,"Free gift card for the first 100 people, claim yours now {url}"
+Spam,,,LIMITED TIME OFFER: lifetime access for only {amount}!!! Buy now
+Spam,,,Your loan of {big} has been approved. Contact Mr. {name} on WhatsApp {phone}.
+Spam,,,"I am Barrister {name}, a client of mine died leaving {big}. I need your help to transfer the funds."
+Spam,,,"Dear beneficiary, your compensation fund of {big} is ready for release."
+Spam,,,Lose 10 kg in 2 weeks with this miracle tea. Order today.
+Spam,,,"Join our 3 month digital marketing course in {city}. Admissions open, limited seats!"
+Spam,,,"Property for sale in {city}, easy instalments, call {phone} for booking."
+Spam,,,Eid sale! Flat {percent}% off on lawn suits. Visit your nearest outlet.
+Spam,,,Download our app now and get {amount} cashback on your first order.
+Spam,,,Subscribe to our newsletter for weekly deals and exclusive coupons.
+Spam,,,"We buy used cars for cash, best price guaranteed. Call {phone}"
+Spam,,,"Boost your immune system naturally with our herbal supplement, {percent}% discount today."
+Spam,,,"Hello dear, I found your profile interesting. Message me on WhatsApp {phone}"
+Spam,,,Need a website? Starting from {amount} only. DM for details.
+Spam,,,Forward this message to 10 people and you will receive good luck tomorrow.
+Spam,,,"Black Friday deals start now: TVs, laptops and phones from {amount}. {url}"
+Spam,,,"Sell your products to millions of customers, list with us for free."
+Spam,,,"Get verified on Instagram in 24 hours, blue tick guaranteed. Inbox us."
+Spam,,,"Hiring! Part time online job, {amount} daily, WhatsApp {phone}"
+Spam,,,Your package is waiting. Confirm your delivery address here {url}
+Spam,,,"Dear user, your mailbox is full. Click {url} to upgrade your storage."
+Spam,,,Special promotion for our valued customers: refer 3 friends and win a {prize}.
+Spam,,,New arrivals! {items} starting at {amount}. Order on WhatsApp {phone}.
+Spam,,,We offer bulk SMS and email marketing services with {percent}% delivery rate.
+Spam,,,Make your dream home a reality with our interior design packages. Free consultation.
+Spam,,,"mubarak ho! aap ne {big} ka inaam jeet liya hai, abhi call karein {phone}"
+Spam,,,"ghar baithe paise kamayein, rozana {amount}, rabta karein {phone}"
+Spam,,,آپ نے انعام جیت لیا ہے، ابھی کال کریں {phone}
+Spam,,,CLICK HERE {url}
+Spam,,,FREE FREE FREE!!! {url}
+Spam,,,$$$ easy cash $$$ text YES to {phone}
+Spam,,,"Hi friend, can I interest you in an amazing business opportunity?"
+Spam,,,As a token of appreciation we are giving away {n} free vouchers. Tap the link {url}
+Spam,,,"Upgrade your wardrobe with {percent}% off, use code {promo} today."
+Spam,,,Weekend special: kids eat free with every family meal.
+Spam,,,Don't miss our Grand Opening in {city}! Free gifts for the first 50 visitors.
+Spam,,,Get the best {items} at wholesale prices. Message for catalogue.
+Spam,,,Lower your electricity bill with solar. Get a free quote.
+Spam,,,"Dear sir, we are manufacturer of {items} from China, please send us your requirement."
+Spam,,,"Guest post available on high DA sites, {amount} per link."
+Spam,,,Learn forex trading from experts and earn from day one. {url}
+Spam,,,Cheap flights to Dubai from {amount}. Book today.
+Spam,,,This week only: free installation with every AC purchase.
+Spam,,,"Trusted astrologer, solve love and money problems in 3 days. Call {phone}"
+Spam,,,Your refund of {amount} is ready. Enter your card number to receive it: {url}
+Spam,,,Unusual sign-in detected. Confirm your password at {url} or your account will be deleted.
+Spam,,,We help companies like yours get more leads. Can we have 10 minutes this week?
+Spam,,,"I sell verified email lists for every industry, {amount} for 1 million contacts."
+Spam,,,"Hurry! Only a few pieces left. {items} at half price, delivery all over Pakistan."
+Spam,,,Sale sale sale! Everything under {amount}. Visit us in {city}.
+Spam,,,Get {percent}% off your next order. Tap to redeem {url}
+Spam,,,Grow your Instagram fast! {n}00 followers for {amount}.
+Spam,,,Get more customers with Google Ads. Our experts manage everything for you.
+Spam,,,"Rank higher on Google, guaranteed first page or your money back."
+Spam,,,We build mobile apps and websites for startups. Ask for our portfolio.
+Spam,,,"Hi, we are a digital agency and would love to redesign your website."
+Spam,,,"Do you need backlinks? High quality, low price."
+Spam,,,We can supply {items} in bulk to your company. Please see our catalogue {url}
+Spam,,,"Outsource your data entry to us, {amount} per hour."
+Spam,,,Would your company be interested in a sponsored post?
+Spam,,,Quick question: who handles marketing at your company? We have a great offer.
+Spam,,,"Congratulations, your number was chosen in our weekly draw. Claim {big} now."
+Spam,,,You are today's lucky visitor! Spin the wheel and win a {prize}.
+Spam,,,Final notice: your {prize} is waiting. Confirm shipping {url}
+Spam,,,Send this to 5 groups and get free balance on your SIM.
+Spam,,,Free recharge! Click {url} and enter your number.
+Spam,,,Your card has been blocked. Update your details at {url}
+Spam,,,"Dear customer your bank account is on hold, share your PIN to unblock it."
+Spam,,,Tax refund of {amount} approved. Submit your card details {url}
+Spam,,,Act now! Only {n} spots left for our trading course.
+Spam,,,Double your bitcoin in 24 hours {url}
+Spam,,,Turn {amount} into {big} with our trading robot.
+Spam,,,Earn passive income from your phone. Ask me how.
+Spam,,,Become your own boss! Join our network and earn weekly.
+Spam,,,"No interest loans for everyone, bad credit accepted. Apply today {url}"
+Spam,,,Personal loan up to {big} in one hour. Call {phone}
+Spam,,,Up to {percent}% off sitewide! Use code {promo}.
+Spam,,,{percent}% OFF {items}
+Spam,,,Clearance! {items} from {amount} while stocks last.
+Spam,,,"New season, new styles. Shop {items} online at {url}"
+Spam,,,"This Friday only, all {items} half price at our {city} store."
+Spam,,,Our biggest sale of the year starts tomorrow. Set your alarm!
+Spam,,,Order before midnight and get free delivery on {items}.
+Spam,,,"Buy 2 get 1 free on {items}, today only."
+Spam,,,Exclusive deal for members: {percent}% off with code {promo}.
+Spam,,,Our restaurant is now open in {city}. Family platter only {amount}!
+Spam,,,Try our new burger with fries and a drink for {amount}. Order now {phone}
+Spam,,,"Umrah packages from {amount}, book your seat today. Call {phone}"
+Spam,,,"Study abroad with a scholarship! Free counselling session, register now."
+Spam,,,IELTS classes start Monday. Get {percent}% off when you enrol this week.
+Spam,,,"Plots available in a new housing scheme near {city}, book with only {amount}."
+Spam,,,"AC repair and service at your doorstep, call {phone}."
+Spam,,,"Slim down fast with our tea. No diet, no gym."
+Spam,,,Hair loss? Our oil gives results in 10 days.
+Spam,,,Meet singles near you tonight {url}
+Spam,,,"I am a widow with {big} to donate, please contact me privately."
+Spam,,,"Hello friend, I have a business proposal worth {big}. Reply for details."
+Spam,,,Subscribe to my channel please {url}
+Spam,,,Nice post! Visit my profile for free stuff.
+Spam,,,Love this! Check my page for cheap {items}.
+Spam,,,Good product. If you want free reviews contact me on WhatsApp {phone}
+Spam,,,Text WIN to {phone} to enter.
+Spam,,,free iphone {url}
+Spam,,,cheap {items} {url}
+Spam,,,make money online fast
+Spam,,,best price {items} wholesale
+Spam,,,lakhon jeetne ka mauqa! abhi message karein {phone}
+Spam,,,"{percent}% discount sirf aaj, jaldi karein! {items}"
+Spam,,,"online kamai ka behtareen tareeqa, join karein {url}"
+Spam,,,زبردست سیل! تمام اشیاء پر {percent}٪ رعایت
+Spam,,,گھر بیٹھے پیسے کمائیں، رابطہ کریں {phone}
+Spam,,,"Hi there! Loved your website. We help brands like yours get more traffic, interested?"
+Spam,,,"Thank you for your time. I sell leads for your industry, shall I send a sample?"
+Spam,,,I run a marketing agency and can bring you new clients every week.
+Spam,,,We are a software company offering website and app development at low cost.
+Spam,,,"We are a team of designers available for freelance projects, contact us for rates."
+Spam,,,Your website has several errors that are costing you visitors. We fix them for a small fee.
+Spam,,,GET RICH FAST $$$
+Spam,,,"Get rich with crypto, limited slots available."
+Spam,,,Investment plan with {percent}% monthly profit. Minimum {amount}.
+Spam,,,"Buy likes and followers, cheap and instant."
+Spam,,,"Your payment was declined, update your card here {url}"
+Spam,,,Your subscription has expired. Renew here to avoid losing access {url}
+Spam,,,We could not process your last payment. Log in here to fix it: {url}
+Spam,,,Security alert: your account will be closed today. Verify now {url}
+Spam,,,"Free trial of our slimming pills, just pay shipping {url}"
+Spam,,,Free ebook: how to make your first million {url}
+Spam,,,Don't pay full price! Everything {percent}% off this week.
+Spam,,,Sale ends soon! Grab your {items} now.
+Spam,,,Back in stock and on sale: {items}. Shop before they are gone.
+Spam,,,New in: {items}. Free delivery nationwide.
+Spam,,,"{percent}% off for new customers, code {promo}"
+Spam,,,Weekend offer: buy any two {items} and save {percent}%.
+Spam,,,"Mother's Day special on {items}, order today."
+Spam,,,Join thousands of happy customers and start saving today {url}
+Spam,,,Win {amount} every day by answering one question. Text PLAY to {phone}
+Spam,,,You've been pre-approved for a credit card with no annual fee. Apply {url}
+Spam,,,"Hurry, limited stock! {items} at the lowest price in town."
+Spam,,,Our agency designs logos and websites. First design free.
+Spam,,,We write blog articles and get you backlinks from big sites.
+Spam,,,Share your OTP to receive your prize money.
+Spam,,,"Dear customer, share the code you received to unlock your account."
+Spam,,,"Earn from home, no investment. Message me now."
+Spam,,,"Lose weight without exercise, order now."
+Spam,,,Find your soulmate tonight {url}
+Spam,,,Check my page for cheap {items} {url}
+Spam,,,"I can get you more clients, are you free for a quick call?"
+Spam,,,"Business loan up to {big}, apply today."
+Spam,,,Win a brand new {prize}! Enter now {url}
+Spam,,,Win a brand new car
+Spam,,,You won!!!
+Spam,,,Free money
+Spam,,,"Big discounts on {items}, shop today"
+Spam,,,سستے داموں {items} خریدیں، ابھی آرڈر کریں {phone}
+Spam,,,لون حاصل کریں، فوری منظوری {phone}
+Spam,,,Tired of your slow internet? Switch to us and save {percent}%.
+Spam,,,Our agency can double your sales with online ads. Can we talk?
+Spam,,,Follow {name} on all platforms for new music every week.
+Spam,,,"Whitening cream, visible results in a week, cash on delivery."
+Spam,,,"We want to publish a sponsored article on your blog, what do you charge?"
+Spam,,,"Refer a friend and earn cash, our programme is back!"
+Spam,,,"I write 5 star reviews for your business, cheap."
+Spam,,,Learn Excel in 10 days! Early bird price ends Friday.
+Spam,,,"Visa for {country} in two weeks, high success rate, call us."
+Spam,,,"Premium accounts for cheap: music, films, games, lifetime access."
+Spam,,,Tonight only: live music and two for one pizza at our place.
+Spam,,,"Clearance at all branches, buy two get one free"
+Spam,,,Share the code you received to keep your number active.
+Spam,,,"Your domain expires soon, renew here {url}"
+Spam,,,Kitchen sale! Pans and plates from {amount} until Sunday.
+Spam,,,Place your first bet tonight and we match it.
+Spam,,,ghar se kaam karein aur mahana {amount} kamayein
+Spam,,,"We offer cleaning services for offices, first visit free."
+Spam,,,"Dance classes start next week, sign up with a friend and save {percent}%."
+Spam,,,Solar panels for your roof? Ask us for a free quote.
+Spam,,,"Hi, we supply {items} to shops like yours. May I send our price list?"
+Spam,,,"Give your home a new look with our curtains, delivery in two days."
+Spam,,,"New menu, new taste! Visit our cafe in {city} this week."
+Spam,,,You are owed a refund of {amount}. Claim it here {url}
+Spam,,,"Dear customer, a refund is waiting for you: {url}"
+Spam,,,"Dear customer, your refund could not be sent. Confirm your card at {url}"
+Spam,,,"Dear client, your invoice is overdue. Pay here to avoid a fine {url}"
+Spam,,,"Dear user, we noticed a problem with your payment. Fix it here {url}"
+Spam,,,Final reminder: confirm your account within 12 hours {url}
+Spam,,,Click the link to receive your payment {url}
+Spam,,,Your order is on hold. Pay the small fee here {url}
+Spam,,,We tried to deliver your parcel. Choose a new time here {url}
+Spam,,,"We are a web design company in {city}, contact us for a free quote."
+Spam,,,We are a call centre offering trained support staff at low rates.
+Spam,,,"Software house in {city} looking for new clients, ask for our rates."
+Small Talk,,,hi
+Small Talk,,,"Hello, hope you are having a nice day!"
+Small Talk,,,Good morning team!
+Small Talk,,,"Hi, how are you doing today?"
+Small Talk,,,Happy new year to everyone!
+Small Talk,,,Hope all is well with you and your family.
+Small Talk,,,Just saying hi 👋
+Small Talk,,,Have a great weekend!
+Small Talk,,,Thank you!
+Small Talk,,,ok thanks
+Small Talk,,,"Got it, thanks."
+Small Talk,,,"Hey there, what's up?"
+Small Talk,,,Happy birthday!
+Small Talk,,,Eid Mubarak to the whole team
+Small Talk,,,Merry Christmas and happy holidays
+Small Talk,,,Good night
+Small Talk,,,See you soon
+Small Talk,,,lol
+Small Talk,,,haha nice one
+Small Talk,,,test
+Small Talk,,,testing 123
+Small Talk,,,"just testing this form, please ignore"
+Small Talk,,,asdf asdf
+Small Talk,,,"Nice weather today, isn't it?"
+Small Talk,,,Did you watch the match last night?
+Small Talk,,,Who are you?
+Small Talk,,,Tell me a joke
+Small Talk,,,"salam, kaise hain aap?"
+Small Talk,,,aoa
+Small Talk,,,kya haal hai
+Small Talk,,,السلام علیکم
+Small Talk,,,صبح بخیر
+Small Talk,,,sorry wrong number
+Small Talk,,,oops sent by mistake
+Small Talk,,,never mind
+Small Talk,,,please ignore my last message
+Small Talk,,,"no worries, bye"
+Small Talk,,,Sending good vibes to your team today
+Small Talk,,,Long time no see! Hope you're keeping well.
+Small Talk,,,It was nice meeting you at the conference.
+Small Talk,,,This is {name}.
+Small Talk,,,Hello from {city}!
+Small Talk,,,"Good evening sir, I hope this email finds you well."
+Small Talk,,,"Dear Sir/Madam,"
+Small Talk,,,Wishing you all a wonderful day ahead
+Small Talk,,,Hope your week is going well
+Small Talk,,,What are you doing this weekend?
+Small Talk,,,"I am {name}, nice to meet you"
+Small Talk,,,ha ha ha
+Small Talk,,,good luck with everything
+Small Talk,,,Enjoy your holidays!
+Small Talk,,,Blessed Friday to all
+Small Talk,,,good afternoon
+Small Talk,,,good evening
+Small Talk,,,Hello everyone!
+Small Talk,,,"Hey, how's it going?"
+Small Talk,,,How was your weekend?
+Small Talk,,,Hope you're having a good day so far
+Small Talk,,,"Thanks, have a good one"
+Small Talk,,,"Thank you, that's all"
+Small Talk,,,okay thank you bye
+Small Talk,,,alright
+Small Talk,,,cool
+Small Talk,,,welcome
+Small Talk,,,yes
+Small Talk,,,no
+Small Talk,,,"Nothing, just checking in"
+Small Talk,,,just wanted to say hello
+Small Talk,,,Greetings from {city}
+Small Talk,,,Good to hear from you
+Small Talk,,,Take care
+Small Talk,,,Wishing you a happy Eid
+Small Talk,,,Happy Diwali to you all
+Small Talk,,,Happy Independence Day!
+Small Talk,,,Season's greetings from all of us
+Small Talk,,,What time is it there?
+Small Talk,,,What's for lunch today?
+Small Talk,,,I'm bored
+Small Talk,,,Sing me a song
+Small Talk,,,Can you tell me a story?
+Small Talk,,,hello hello mic testing
+Small Talk,,,this is a test message
+Small Talk,,,"test ticket, please delete"
+Small Talk,,,qwerty
+Small Talk,,,blah blah
+Small Talk,,,"sorry, wrong chat"
+Small Talk,,,"typo, ignore that"
+Small Talk,,,Which team do you support?
+Small Talk,,,The match yesterday was amazing
+Small Talk,,,It's raining here
+Small Talk,,,kaise ho?
+Small Talk,,,allah hafiz
+Small Talk,,,jumma mubarak
+Small Talk,,,shukriya bhai
+Small Talk,,,subah bakhair
+Small Talk,,,عید مبارک
+Small Talk,,,آپ کیسے ہیں؟
+Small Talk,,,شکریہ
+Small Talk,,,good afternoon to all
+Small Talk,,,hello sir
+Small Talk,,,hello ma'am
+Small Talk,,,hey team!
+Small Talk,,,Hi there
+Small Talk,,,hi everyone
+Small Talk,,,hi hi hi
+Small Talk,,,thx
+Small Talk,,,ty
+Small Talk,,,thank u so much
+Small Talk,,,many thanks
+Small Talk,,,"thanks a lot, bye"
+Small Talk,,,cheers
+Small Talk,,,much appreciated
+Small Talk,,,ok
+Small Talk,,,okay
+Small Talk,,,great
+Small Talk,,,noted
+Small Talk,,,understood
+Small Talk,,,will do
+Small Talk,,,no problem
+Small Talk,,,np
+Small Talk,,,hope you had a good weekend
+Small Talk,,,hope this message finds you well
+Small Talk,,,hope you're all doing okay
+Small Talk,,,have a lovely evening
+Small Talk,,,stay safe everyone
+Small Talk,,,wish you all the best
+Small Talk,,,namaste
+Small Talk,,,walaikum salam
+Small Talk,,,assalam o alaikum
+Small Talk,,,assalamualaikum
+Small Talk,,,السلام علیکم ورحمۃ اللہ
+Small Talk,,,شب بخیر
+Small Talk,,,how are you
+Small Talk,,,how are you all doing
+Small Talk,,,"hello, how is everyone?"
+Small Talk,,,what's new?
+Small Talk,,,hello and good morning
+Small Talk,,,good day
+Small Talk,,,greetings
+Small Talk,,,nice to meet you
+Small Talk,,,I hope you are fine
+Small Talk,,,have fun
+Small Talk,,,happy friday
+Small Talk,,,test message
+Small Talk,,,1 2 3 test
+Small Talk,,,abc
+Small Talk,,,hello world
+Small Talk,,,hiya
+Small Talk,,,wa alaikum salam
+Small Talk,,,hmm
+Small Talk,,,cool okay
+Small Talk,,,just checking if this works
+Small Talk,,,does this work? test
+Small Talk,,,Is anyone watching the match?
+Small Talk,,,It's so hot today
+Small Talk,,,What's your favourite food?
+Small Talk,,,Wish you a happy and prosperous new year
+Small Talk,,,kaise ho sab
+Small Talk,,,are you enjoying the holidays?
+Small Talk,,,sounds good
+Small Talk,,,talk to you later
+Small Talk,,,I'm just looking around
