@@ -4,20 +4,36 @@ This is a Python program that helps a support team sort customer messages. It re
 
 ## How to run it
 
-You need Python 3.10 or newer. First install the packages, then run the program on the sample file:
+You need Python 3.10 or newer. First download the project and install the packages:
 
 ```
+git clone https://github.com/Hussnainoffical/ticket-analyzer
+cd ticket-analyzer
 pip install -r requirements.txt
+```
+
+### Without an API key
+
+The program works without a key and without internet, because the trained model comes with the project. Run it on the sample file, or use live mode to type a message and see the answer right away:
+
+```
 python main.py data/sample_tickets.csv
-```
-
-The result is saved in `output/results.csv`. You can also use your own CSV, JSON, JSONL or TXT file. If you want to type a message and see the answer right away, use live mode:
-
-```
 python main.py --live
 ```
 
-The program works without a key and without internet, also in live mode. If you want better answers and replies written by AI, get a [free Gemini key](https://aistudio.google.com/apikey), copy `.env.example` to `.env` and put the key there. A free key has a daily limit, and when it is used up the program goes on with the offline model. If you have a key but want to use only the offline model, add `--local` to the command. Please don't use real customer messages with a free key, because Google can use that data. The sample result in `output/` was made with Gemini.
+The result of the first command is saved in `output/results.csv`. You can also use your own CSV, JSON, JSONL or TXT file.
+
+### With an API key
+
+With a Gemini key you get better answers and replies written by AI. Get a [free Gemini key](https://aistudio.google.com/apikey), make a copy of `.env.example` with the name `.env`, and put your key in it like this:
+
+```
+LLM_API_KEY=your_key_here
+```
+
+Then run the same commands as above. The program finds the key and uses Gemini. The line "Engine" shows which model gave the answer. If you have a key but want to use only the offline model, add `--local` to the command.
+
+A free key has a daily limit, and when it is used up the program goes on with the offline model. Please don't use real customer messages with a free key, because Google can use that data. The sample result in `output/` was made with Gemini.
 
 ## How it works
 
