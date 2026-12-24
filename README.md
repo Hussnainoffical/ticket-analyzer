@@ -1,51 +1,42 @@
 # Ticket Analyzer
 
-This program reads customer messages, ignores spam and greetings, and turns the rest into support tickets. Each ticket gets a category, priority, sentiment, product name and a suggested reply.
+This is a Python program that helps a support team sort customer messages. It reads messages from a file, ignores spam, promotions and greetings, and turns the real ones into support tickets. For every ticket it gives a category (Bug Report, Feature Request, Billing Issue or General Inquiry), a priority (Low, Medium, High or Urgent), the sentiment, the product name and a suggested reply.
 
-## How to run
+## How to run it
 
-You need Python 3.10 or newer.
+You need Python 3.10 or newer. First install the packages, then run the program on the sample file:
 
 ```
 pip install -r requirements.txt
 python main.py data/sample_tickets.csv
 ```
 
-The result is saved in `output/results.csv`. The input can be a CSV, JSON, JSONL or TXT file.
-
-To type messages yourself and see the result right away:
+The result is saved in `output/results.csv`. You can also use your own CSV, JSON, JSONL or TXT file. If you want to type a message and see the answer right away, use live mode:
 
 ```
 python main.py --live
 ```
 
-Add `--local` to use only the offline model.
-
-It works offline. To get AI-written replies, copy `.env.example` to `.env` and add a [free Gemini key](https://aistudio.google.com/apikey). The sample in `output/` was made with Gemini. Google can use data sent with a free key, so don't use real customer messages with it.
+The program works without internet. If you want better answers and replies written by AI, get a [free Gemini key](https://aistudio.google.com/apikey), copy `.env.example` to `.env` and put the key there. If you have a key but want to use only the offline model, add `--local` to the command. Please don't use real customer messages with a free key, because Google can use that data. The sample result in `output/` was made with Gemini.
 
 ## How it works
 
-1. `reader.py` reads the file.
-2. `filters.py` cleans the text and ignores empty messages and greetings.
-3. `model.py` loads the trained model. It ignores spam and picks the category and sentiment. It ignores a message only when it is more than 80% sure, because losing a real customer is worse than reading one spam message.
-4. `rules.py` sets the priority, finds the product name and writes a simple reply.
-5. If there is a key, `llm.py` sends the messages to Gemini, also the ones the local model wants to ignore, and its answers replace the local ones. The priority still comes from `rules.py`, so similar messages get the same priority. If Gemini fails, or calls a short review small talk, the local answer stays, so no ticket is lost.
+First, `reader.py` reads the file and `filters.py` cleans the text and removes empty messages and greetings. Then `model.py` uses my trained model to find spam and to choose the category and sentiment. It ignores a message only when it is more than 80% sure, because losing a real customer is worse than reading one spam message. After that, `rules.py` sets the priority, finds the product name and writes a simple reply.
 
-## The model
+If there is a Gemini key, `llm.py` also sends the messages to Gemini and uses its answers instead. The priority still comes from my rules, so similar messages get the same priority. If Gemini fails, the program keeps the offline answer, so no ticket is lost.
 
-It is a logistic regression on TF-IDF features, made with scikit-learn. The trained model is in `model/model.joblib`. To train it again, run `python train.py`.
+## The model and the data
 
-`data/corpus.csv` has 16,361 messages. 8,448 were generated from sentence patterns, 2,612 are short and casual messages like "good product" and "app not opening bro", and 5,301 are real messages from [Banking77](https://github.com/PolyAI-LDN/task-specific-datasets), [Sentiment Labelled Sentences](https://archive.ics.uci.edu/dataset/331/sentiment+labelled+sentences), [SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) (all CC BY 4.0) and [CLINC150](https://github.com/clinc/oos-eval) (CC BY 3.0). I took a sample of each, changed the labels to match these categories and removed adult spam.
+The offline model is a logistic regression with TF-IDF, made with scikit-learn. It is already trained and saved in `model/model.joblib`. You can train it again with `python train.py`.
 
-## Accuracy
+The training file `data/corpus.csv` has 16,361 messages. 8,448 of them were generated from sentence patterns and 2,612 are short, casual messages like "good product" or "app not opening bro". The other 5,301 are real messages from public datasets: [Banking77](https://github.com/PolyAI-LDN/task-specific-datasets), [Sentiment Labelled Sentences](https://archive.ics.uci.edu/dataset/331/sentiment+labelled+sentences) and [SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection), which are CC BY 4.0, and [CLINC150](https://github.com/clinc/oos-eval), which is CC BY 3.0. Only a part of each dataset is used, the labels were changed to fit this project, and adult spam was removed.
 
-`python evaluate.py` checks messages that were not used for training. Add `--llm` to test Gemini.
+## How good is it
 
-| Messages | Category | Priority | Sentiment | Product | Real customers ignored |
-|---|---|---|---|---|---|
-| 132 new messages, offline | 94% | 86% | 96% | 66% | 0 of 97 |
-| 132 new messages, Gemini | 98% | 88% | 96% | 91% | 0 of 97 |
-| 448 difficult messages, offline | 89% | 84% | 93% | 62% | 0 of 302 |
-| 448 difficult messages, Gemini | 98% | 89% | 99% | 86% | 0 of 302 |
+You can check the accuracy with `python evaluate.py`, and add `--llm` to check Gemini. It uses messages that were not used for training.
 
-The offline model reads English and some Urdu. It often misses sarcasm.
+On 132 normal messages, the offline model got 94% of the categories, 86% of the priorities, 96% of the sentiments and 66% of the product names right. With Gemini it was 98%, 88%, 96% and 91%.
+
+I also tested 448 difficult messages. The offline model got 89% of the categories, 84% of the priorities, 93% of the sentiments and 62% of the product names right. With Gemini it was 98%, 89%, 99% and 86%. No real customer message was ignored in these tests.
+
+The program is not perfect. The offline model understands English and some Urdu, but it often misses sarcasm and product names. Sometimes a spam or chat message still becomes a ticket.
