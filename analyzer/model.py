@@ -10,7 +10,7 @@ from analyzer.rules import ProductFinder, priority, reply
 MODEL_FILE = Path(__file__).parent.parent / "model" / "model.joblib"
 
 # losing a real customer is worse than reading one spam message
-SPAM_LIMIT = 0.75
+SPAM_LIMIT = 0.8
 
 
 def simplify(text):

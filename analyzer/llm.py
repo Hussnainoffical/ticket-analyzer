@@ -19,8 +19,9 @@ category
 - Billing Issue: charges, refunds, invoices, payments, subscriptions. If a bug also cost the customer money, choose this.
 - General Inquiry: any other question or feedback, including praise, complaints and delivery problems
 - Spam: adverts, scams, phishing, sales pitches. A customer complaining about spam is not spam.
-- Small Talk: a greeting or chat with no request
-For Spam and Small Talk return only id and category.
+- Small Talk: only a greeting, a thank you or chat that says nothing about a product or service.
+  Any opinion or review is General Inquiry, even a very short one such as "good product" or "bad service".
+For Spam and Small Talk return only id and category. For the others return every field.
 
 priority
 - Urgent: security, lost data, an outage, or something broken that the customer needs fixed right away
@@ -99,10 +100,9 @@ class LLM:
 
 def read_answer(content, batch):
     try:
-        # sometimes there is extra text around the json
-        data = json.loads(content[content.index("{"):content.rindex("}") + 1])
-        items = list(data["tickets"])
-    except (AttributeError, KeyError, TypeError, ValueError):
+        # take only the list because sometimes there is extra text around it
+        items = json.loads(content[content.index("["):content.rindex("]") + 1])
+    except (AttributeError, ValueError):
         return {}
 
     texts = dict(enumerate(batch, 1))

@@ -5,8 +5,8 @@ import unicodedata
 URL = re.compile(r"(?:https?://|www\.)\S+|\b[\w-]+\.(?:com|net|org|io|co|pk)\b\S*")
 
 GREETINGS = set("""
-    hi hii hiya hello hey heyy hmm dear greetings morning afternoon evening night day weekend hope wish wishing
-    thanks thank thx ty cheers ok okay bye goodbye welcome test testing
+    hi hii hiya helo hello hy hey heyy yo sup wassup gm gn hmm dear greetings morning afternoon evening night day weekend hope wish wishing
+    thanks thank thankyou thx ty cheers bye goodbye welcome test testing
     year birthday holidays christmas xmas eid ramadan mubarak diwali easter jumma
     salam aoa assalam asalam alaikum walaikum assalamualaikum hafiz shukriya namaste hola bonjour ciao
     السلام علیکم وعلیکم شکریہ مبارک عید صبح شب بخیر
@@ -14,10 +14,12 @@ GREETINGS = set("""
 
 FILLERS = set("""
     a an the to of and with so much many very lot i you your u it is are am how all this new
-    good great nice lovely wonderful happy merry have having well fine doing going today finds message
+    ok okay good great nice lovely wonderful happy merry have having well fine doing going today finds message
     team sir madam ma'am everyone everybody there guys folks friends family support whole week
     o wa allah khuda bhai sab aap ap kaise hain hai ho آپ کیسے ہیں سب کو بہت جناب
 """.split())
+
+SHORT_ANSWERS = {"ok", "okay", "k", "yes", "no", "yeah"}
 
 
 def clean(text):
@@ -37,8 +39,12 @@ def no_request(text):
     text = re.sub(r"(.)\1{2,}", r"\1", text)  # hiiii becomes hi
     words = set(re.findall(r"[^\W\d_]+(?:'[^\W\d_]+)*", text))
 
+    if re.fullmatch(r"\s*\d+/\d+\s*", text):
+        return None  # a rating like 10/10
     if not words or text in ("n/a", "na", "null", "none", "nan"):
         return "Empty"
+    if words <= SHORT_ANSWERS:
+        return "Small Talk"
     # small talk has a greeting and nothing else that matters
     if words & GREETINGS and words <= GREETINGS | FILLERS:
         return "Small Talk"

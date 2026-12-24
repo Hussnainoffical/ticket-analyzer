@@ -16,6 +16,9 @@ def process(messages, model, llm=None):
         # if the llm fails the local answer stays so no ticket is lost
         tickets = [t for t in dict.fromkeys(texts) if "ignored_reason" not in answers[t]]
         for text, answer in llm.analyze(tickets).items():
+            # gemini sometimes calls a short review small talk but a review has an opinion
+            if answer.get("ignored_reason") == "Small Talk" and answers[text]["sentiment"] != "Neutral":
+                continue
             answers[text] = {**answer, "engine": llm.model}
 
     return [make_row(message, answers[text]) for message, text in zip(messages, texts)]
