@@ -1,68 +1,116 @@
-"""Turns a file of customer messages into structured tickets.
-
-    python main.py data/sample_tickets.csv
-"""
 import argparse
+import csv
 import os
-import sqlite3
 import sys
 from collections import Counter
+from pathlib import Path
 
 from dotenv import load_dotenv
 
 from analyzer.llm import LLM
-from analyzer.local_model import LocalModel
+from analyzer.model import LocalModel
 from analyzer.pipeline import process
 from analyzer.reader import read_messages
-from analyzer.rules import LEVELS
-from analyzer.store import save
 
 GEMINI = "https://generativelanguage.googleapis.com/v1beta/openai/"
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="Turn a file of customer messages into structured tickets.")
+    parser = argparse.ArgumentParser(description="Turn customer messages into support tickets")
     parser.add_argument("input", nargs="?", default="data/sample_tickets.csv", help="CSV, JSON, JSONL or TXT file")
-    parser.add_argument("--out", default="output", help="folder for results.csv and tickets.db")
-    parser.add_argument("--local", action="store_true", help="don't call the LLM even if a key is set")
+    parser.add_argument("--live", action="store_true", help="type messages and see the result")
+    parser.add_argument("--local", action="store_true", help="do not use the LLM")
+    parser.add_argument("--out", default="output", help="folder for results.csv")
     args = parser.parse_args(argv)
 
     try:
-        messages = read_messages(args.input)
-        llm = None if args.local else connect_llm()
-        rows = process(messages, LocalModel(), llm)
-        save(rows, args.out)
+        if args.live:
+            # fewer retries so you do not wait long for an answer
+            live(LocalModel(), None if args.local else connect_llm(retries=2))
+        else:
+            run_file(args.input, args.out, None if args.local else connect_llm())
     except PermissionError as err:
-        sys.exit(f"Error: can't open {err.filename}. If it's open in Excel, close it and run again.")
-    except (OSError, ValueError, sqlite3.Error) as err:
+        sys.exit(f"Error: can't open {err.filename}. If it is open in Excel, close it and run again.")
+    except (OSError, ValueError) as err:
         sys.exit(f"Error: {err}")
 
-    print()
-    print_summary(rows)
-    if llm and llm.error:
-        print(f"\nThe LLM stopped answering, so the local model filled in. Reason: {str(llm.error)[:200]}")
-    print(f"\nSaved to {args.out}/results.csv and {args.out}/tickets.db")
 
-
-def connect_llm():
+def connect_llm(retries=8):
     load_dotenv()
     key = os.getenv("LLM_API_KEY")
-    if key:
-        return LLM(key, os.getenv("LLM_BASE_URL") or GEMINI, os.getenv("LLM_MODEL") or "gemini-3.5-flash-lite")
+    if not key:
+        return None
+    return LLM(key, os.getenv("LLM_BASE_URL") or GEMINI, os.getenv("LLM_MODEL") or "gemini-3.5-flash-lite", retries)
+
+
+def run_file(path, folder, llm):
+    messages = read_messages(path)
+    rows = process(messages, LocalModel(), llm)
+    save_csv(rows, folder)
+    print_summary(rows)
+    print_llm_error(llm)
+    print(f"\nSaved to {folder}/results.csv")
+
+
+def live(model, llm):
+    print("Type a message and press Enter. Type exit to stop.")
+    while True:
+        try:
+            message = input("\nMessage: ").strip()
+        except (EOFError, KeyboardInterrupt):
+            print()
+            break
+        if message.lower() in ("exit", "quit"):
+            break
+        if not message:
+            continue
+
+        row = process([{"id": "1", "message": message}], model, llm)[0]
+        if row["status"] == "Ignored":
+            print(f"Ignored: {row['ignored_reason']}")
+        else:
+            print(f"Category:  {row['category']}")
+            print(f"Priority:  {row['priority']}")
+            print(f"Sentiment: {row['sentiment']}")
+            print(f"Product:   {row['product']}")
+            print(f"Reply:     {row['suggested_reply']}")
+            print(f"Engine:    {row['engine']}")
+        print_llm_error(llm)
+
+
+def save_csv(rows, folder):
+    Path(folder).mkdir(parents=True, exist_ok=True)
+    # this encoding makes excel show urdu and emoji correctly
+    with open(Path(folder) / "results.csv", "w", encoding="utf-8-sig", newline="") as f:
+        writer = csv.DictWriter(f, rows[0].keys())
+        writer.writeheader()
+        for row in rows:
+            writer.writerow({column: safe_cell(value) for column, value in row.items()})
+
+
+def safe_cell(value):
+    # excel runs a cell that starts with these as a formula
+    if value.startswith(("=", "+", "-", "@", "\t", "\r")):
+        return "'" + value
+    return value
 
 
 def print_summary(rows):
-    ignored = Counter(r["ignored_reason"] for r in rows if r["status"] == "Ignored")
-    kept = [r for r in rows if r["status"] == "Processed"]
-    reasons = ", ".join(f"{n} {reason}" for reason, n in ignored.most_common())
-    print(f"{len(rows)} messages: {len(kept)} processed, {ignored.total()} ignored{f' ({reasons})' if reasons else ''}\n")
+    tickets = [row for row in rows if row["status"] == "Processed"]
+    ignored = Counter(row["ignored_reason"] for row in rows if row["status"] == "Ignored")
+    print(f"\n{len(rows)} messages, {len(tickets)} processed, {len(rows) - len(tickets)} ignored")
+    for reason, count in ignored.items():
+        print(f"  {reason}: {count}")
 
-    counts = Counter((r["category"], r["priority"]) for r in kept)
-    print(f"{'':17}" + "".join(f"{level:>8}" for level in reversed(LEVELS)))
-    for category in ("Bug Report", "Billing Issue", "Feature Request", "General Inquiry"):
-        print(f"{category:17}" + "".join(f"{counts[category, level]:>8}" for level in reversed(LEVELS)))
-    engines = Counter(r["engine"] for r in kept)
-    print("\nAnalyzed by: " + ", ".join(f"{engine} ({n})" for engine, n in engines.most_common()))
+    for column in ("category", "priority", "engine"):
+        print(f"\n{column.title()}")
+        for name, count in Counter(row[column] for row in tickets).most_common():
+            print(f"  {name}: {count}")
+
+
+def print_llm_error(llm):
+    if llm and llm.error:
+        print(f"\nThe LLM did not answer so the local model was used. Reason: {str(llm.error)[:200]}")
 
 
 if __name__ == "__main__":

@@ -1,70 +1,84 @@
-"""Measures accuracy on labelled messages that the local model was not trained on.
-
-    python evaluate.py           local model
-    python evaluate.py --llm     the LLM from .env, on the two small sets (about 25 API calls)
-    python evaluate.py --show    also list every mistake
-"""
 import argparse
 import csv
 import sys
 
-from analyzer.local_model import JUNK, LocalModel
+from analyzer.model import LocalModel
 from analyzer.pipeline import process
-from main import connect_llm
+from main import connect_llm, print_llm_error
 
-FIELDS = ("category", "priority", "sentiment", "product")
+FIELDS = ["category", "priority", "sentiment", "product"]
 
 
-def load(name, keep_row=lambda r: True):
+def load(name):
     with open(f"data/{name}.csv", encoding="utf-8", newline="") as f:
-        return [r for r in csv.DictReader(f) if keep_row(r)]
+        rows = list(csv.DictReader(f))
+    # the model already saw the train rows so test on the others
+    return [row for row in rows if row.get("split") != "train"]
 
 
-def is_match(field, expected, actual):
-    if field == "product":  # "login" and "login page" name the same thing
-        return expected.lower() in actual.lower() or actual.lower() in expected.lower()
-    return expected == actual
+def is_correct(field, expected, answer):
+    if field == "product":
+        # login and login page are the same thing
+        return expected.lower() in answer.lower() or answer.lower() in expected.lower()
+    return expected == answer
 
 
-def evaluate(name, rows, local, llm, show):
-    results = process([{"id": "", "message": r["message"]} for r in rows], local, llm)
-    real = [(r, a) for r, a in zip(rows, results) if r.get("keep", "yes") == "yes" and r["category"] not in JUNK]
-    lost = [r for r, a in real if a["status"] == "Ignored"]
-    ignored = sum(a["status"] == "Ignored" for a in results)
-    junk_caught = f"{ignored - len(lost)} of {len(rows) - len(real)}"
-    print(f"{name:12}{len(rows):>9}{f'{len(lost)} of {len(real)}':>12}{junk_caught:>13}", end="")
+def evaluate(name, rows, model, llm, show):
+    results = process([{"id": "", "message": row["message"]} for row in rows], model, llm)
+    correct = dict.fromkeys(FIELDS, 0)
+    total = dict.fromkeys(FIELDS, 0)
+    customers = lost = junk = junk_caught = 0
+    mistakes = []
 
-    mistakes = [f"ignored: {r['message']}" for r in lost]
+    for row, result in zip(rows, results):
+        ignored = result["status"] == "Ignored"
+        if row.get("keep") == "no" or row["category"] in ("Spam", "Small Talk"):
+            junk += 1
+            junk_caught += ignored
+            continue
+
+        customers += 1
+        if ignored:
+            lost += 1
+            mistakes.append(f"ignored: {row['message']}")
+            continue
+
+        for field in FIELDS:
+            if not row[field]:
+                continue
+            total[field] += 1
+            if is_correct(field, row[field], result[field]):
+                correct[field] += 1
+            else:
+                mistakes.append(f"{field}: expected {row[field]}, got {result[field]}: {row['message']}")
+
+    print(f"\n{name}: {len(rows)} messages")
+    print(f"  real customers ignored: {lost} of {customers}")
+    print(f"  spam and greetings caught: {junk_caught} of {junk}")
     for field in FIELDS:
-        labelled = [(r, a) for r, a in real if r[field] and a["status"] == "Processed"]
-        wrong = [(r, a) for r, a in labelled if not is_match(field, r[field], a[field])]
-        mistakes += [f"{field}: expected {r[field]}, got {a[field]}: {r['message']}" for r, a in wrong]
-        print(f"{1 - len(wrong) / len(labelled):>11.1%}" if labelled else f"{'-':>11}", end="")
-    print()
+        print(f"  {field}: {correct[field] / total[field]:.1%}")
     if show:
-        print(*(f"    {' '.join(m.split())[:150]}" for m in mistakes), sep="\n")
+        for mistake in mistakes:
+            print("   ", " ".join(mistake.split())[:150])
+    print_llm_error(llm)
 
 
 def main():
-    sys.stdout.reconfigure(errors="replace")  # some Windows consoles can't print emoji or Urdu
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--llm", action="store_true")
-    parser.add_argument("--show", action="store_true")
+    # some windows consoles can not print emoji or urdu
+    sys.stdout.reconfigure(errors="replace")
+    parser = argparse.ArgumentParser(description="Check the accuracy on messages the model has not seen")
+    parser.add_argument("--llm", action="store_true", help="test the LLM on the two small sets")
+    parser.add_argument("--show", action="store_true", help="show every mistake")
     args = parser.parse_args()
+
     llm = connect_llm() if args.llm else None
     if args.llm and not llm:
         parser.error("set LLM_API_KEY in .env first")
 
-    sets = {"Edge cases": load("edge_cases"), "Unseen": load("unseen")}
-    if not llm:
-        sets = {"Corpus": load("corpus", lambda r: r["split"] == "test"), **sets}
-    # "lost" is the number that matters most: real tickets that were ignored by mistake
-    print(f"{'':12}{'messages':>9}{'lost':>12}{'junk caught':>13}" + "".join(f"{f:>11}" for f in FIELDS))
-    local = LocalModel()
-    for name, rows in sets.items():
-        evaluate(name, rows, local, llm, args.show)
-    if llm and llm.error:
-        print(f"The LLM stopped answering, so these numbers include local answers. Reason: {str(llm.error)[:200]}")
+    model = LocalModel()
+    names = ["edge_cases", "unseen"] if llm else ["corpus", "edge_cases", "unseen"]
+    for name in names:
+        evaluate(name, load(name), model, llm, args.show)
 
 
 if __name__ == "__main__":

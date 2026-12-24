@@ -1,36 +1,49 @@
 # Ticket Analyzer
 
-Reads customer messages from a file, drops the spam and greetings, and turns the rest into structured tickets: category, priority, sentiment, product and a suggested reply.
+This program reads customer messages, ignores spam and greetings, and turns the rest into support tickets. Each ticket gets a category, priority, sentiment, product name and a suggested reply.
 
-## Run it
+## How to run
+
+You need Python 3.10 or newer.
 
 ```
 pip install -r requirements.txt
 python main.py data/sample_tickets.csv
 ```
 
-You need Python 3.10 or newer. The tickets are saved to `output/results.csv` and `output/tickets.db` (SQLite). This works offline, and the sample in `output/` was made with Gemini. To use an LLM, copy `.env.example` to `.env` and add an API key. A [free Gemini key](https://aistudio.google.com/apikey) is enough.
+The result is saved in `output/results.csv`. The input can be a CSV, JSON, JSONL or TXT file.
+
+To type messages yourself and see the result right away:
+
+```
+python main.py --live
+```
+
+It works offline. To get AI-written replies, copy `.env.example` to `.env` and add a [free Gemini key](https://aistudio.google.com/apikey). The sample in `output/` was made with Gemini. Google can use data sent with a free key, so don't use real customer messages with it.
 
 ## How it works
 
-1. `reader.py` loads a CSV, JSON, JSONL or TXT file.
-2. `filters.py` drops empty messages and greetings. A small scikit-learn classifier (`local_model.py`) drops spam, but only when it is 75% sure, because ignoring a real customer is worse than reading an advert.
-3. The same classifier picks one category and a sentiment for the rest. A bug that also cost the customer money counts as a Billing Issue. `rules.py` adds the priority, product and a template reply.
-4. If there is an API key, `llm.py` sends the tickets to the LLM, 20 per request, and checks each answer against a schema. Valid answers replace the local ones, so if the API fails no ticket is lost.
-5. `store.py` saves everything, including the ignored messages and the reason.
+1. `reader.py` reads the file.
+2. `filters.py` cleans the text and ignores empty messages and greetings.
+3. `model.py` loads the trained model. It ignores spam and picks the category and sentiment. It ignores a message only when it is more than 75% sure, because losing a real customer is worse than reading one spam message.
+4. `rules.py` sets the priority, finds the product name and writes a simple reply.
+5. If there is a key, `llm.py` sends the tickets to Gemini and its answers replace the local ones. If Gemini fails, the local answers stay, so no ticket is lost.
 
-## Tests
+## The model
 
-`python -m pytest` runs the unit tests. `python evaluate.py` scores the offline model on messages it was not trained on (add `--llm` for the LLM).
+It is a logistic regression on TF-IDF features, made with scikit-learn. The trained model is in `model/model.joblib`. To train it again, run `python train.py`.
 
-| Test set | Messages | Lost | Category | Priority | Sentiment | Product |
-|---|---|---|---|---|---|---|
-| Corpus | 2,517 | 1 of 2,179 | 91% | 84% | 88% | 96% |
-| Edge cases | 448 | 0 of 302 | 88% | 84% | 92% | 58% |
-| Unseen | 132 | 1 of 97 | 95% | 85% | 96% | 62% |
-| Edge cases, Gemini | 448 | 2 of 302 | 97% | 82% | 99% | 88% |
-| Unseen, Gemini | 132 | 2 of 97 | 94% | 88% | 96% | 88% |
+`data/corpus.csv` has 13,749 messages. 8,448 were generated from sentence patterns, and 5,301 are real messages from [Banking77](https://github.com/PolyAI-LDN/task-specific-datasets), [Sentiment Labelled Sentences](https://archive.ics.uci.edu/dataset/331/sentiment+labelled+sentences), [SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) (all CC BY 4.0) and [CLINC150](https://github.com/clinc/oos-eval) (CC BY 3.0). I took a sample of each, changed the labels to match these categories and removed adult spam.
 
-"Lost" is a real ticket ignored by mistake. Only the unseen set is a blind test, the others were used while building it. The Gemini rows are one run of `gemini-3.5-flash-lite` and will vary a little. The corpus has 13,749 messages, 5,301 of them real ([sources](corpus/SOURCES.md)), and takes about 5 seconds to process.
+## Accuracy
 
-The offline model reads English and some Urdu, and it often misses sarcasm. The LLM is there for the rest.
+`python evaluate.py` checks messages that were not used for training. Add `--llm` to test Gemini.
+
+| Messages | Category | Priority | Sentiment | Product | Real customers ignored |
+|---|---|---|---|---|---|
+| 132 new messages, offline | 95% | 85% | 96% | 62% | 1 of 97 |
+| 132 new messages, Gemini | 94% | 88% | 96% | 88% | 2 of 97 |
+| 448 difficult messages, offline | 88% | 84% | 92% | 58% | 0 of 302 |
+| 448 difficult messages, Gemini | 97% | 82% | 99% | 88% | 2 of 302 |
+
+The offline model reads English and some Urdu. It often misses sarcasm.
