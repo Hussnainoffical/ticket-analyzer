@@ -14,26 +14,30 @@ def one_of(words):
 
 # hacked accounts and lost data
 DANGER = make_pattern([
-    r"hack(ed|er)", r"compromised", r"changed my (password|email)", r"taken over", r"unauthori[sz]ed", r"broke into", r"data (leak|breach)",
-    r"security (leak|breach|issue|problem|hole|flaw)", r"strangers? can", r"(stranger|someone|somebody|hacker)\b.{0,30}\bmy account",
+    r"hac?k(ed|er)", r"compromised", r"changed my (passw?o?rd|email)", r"taken over", r"unauthori[sz]ed",
+    r"broke into", r"data (leak|breach)",
+    r"security (leak|breach|issue|problem|hole|flaw)", r"strangers? can",
+    r"(stranger|someone|somebody|hacker)\b.{0,30}\bmy account",
     r"(some(one|body) else|other people|another customer|stranger)'s",
-    r"\b(all|everything|years)\b.*\b(deleted|gone|lost|wiped|erased|vanished|disappeared)\b",
+    r"\b(all|everything|years|whole)\b.*\b(deleted|gone|lost|wiped|erased|vanished|disappeared)\b",
     r"\b(data|files|photos|records|notes|projects|progress|contacts|chats|addresses)\b.{0,20}\b(missing|deleted|gone|lost|wiped|erased|vanished|disappeared)\b",
-    r"\blost (all )?(my|our) (data|files|photos|records|notes|projects|progress|contacts|chats)\b",
+    r"\b(lost|deleted|deletes|wiped|wipes|erased|erases)\b.{0,20}\b(data|files|photos|records|notes|projects|progress|contacts|chats)\b",
     r"\b(whole|entire|all our|everyone|nobody|production|server)\b.*\b(down|locked out|can't|cannot|fails?|stuck)\b",
     r"\bnobody\b.{0,30}\bcan\b",
 ])
 
 HURRY = make_pattern([
-    r"\basap\b", r"urgent", r"immediately", r"emergency", r"critical", r"hurry", r"as soon as possible",
+    r"\basap+\b", r"urgent", r"immediately", r"emergency", r"critical", r"hurry", r"as soon as possible",
     r"\b(very|really|super|so) important", r"\b(reply|answer|call|respond)\b.{0,20}\b(fast|quickly|now)\b",
     r"\bneed\b.{0,40}\b(today|tonight)\b",
-    r"\b(help|fix|stop|lock|needs?|please)\b.{0,40}\bright (now|away)", r"\b(fix|solve|freeze|cancel|block)\b.{0,30}\b(now|today)\b",
+    r"\b(help|fix|stop|lock|needs?|please)\b.{0,40}\bright (now|away)",
+    r"\b(fix|solve|freeze|cancel|block)\b.{0,30}\b(now|today)\b",
     r"\bin (an?|one|two|ten|\d+) (minutes?|hours?)\b", r"\bjaldi\b", r"فوری",
 ])
 
 CAN_WAIT = make_pattern([
-    r"not (very |really |that )?(urgent|important)", r"no(t in a)? (rush|hurry)", r"not an? (emergency|urgent|big)", r"low priority", r"some ?day",
+    r"not (very |really |that )?(urgent|important)", r"no(t in a)? (rush|hurry)", r"not an? (emergency|urgent|big)",
+    r"low priority", r"some ?day",
     r"when(ever)? you (have|get) (the |some )?time", r"just (so|letting) you know", r"\bfyi\b",
     r"typo", r"spell", r"cosmetic", r"\bminor\b", r"\btiny\b", r"\bslight", r"\bsmall (thing|glitch)",
 ])
@@ -42,11 +46,14 @@ CAN_WAIT = make_pattern([
 BLOCKED = make_pattern([
     r"can'?t\b", r"cannot", r"won'?t\b", r"unable", r"refuses", r"not letting", r"\bblocking\b",
     r"(not|n't|nt|never|stopped) (work|load|open|respond|connect|finish|sync|start|play|send|sav|upload|show)",
-    r"not (able to )?log ?in", r"not w\w*k", r"(keeps?|kept) (closing|stopping)", r"shuts? down", r"goes (black|white|blank)",
-    r"(code|otp|email|sms)\b.{0,15}\b(not|never|n't|nt) (com|receiv|arriv|sen)", r"crash", r"brok", r"fail", r"error", r"free?z", r"froze", r"stuck", r"\bhang", r"unresponsive", r"corrupt",
-    r"locked", r"suspended", r"denied", r"expired", r"invalid", r"(log|kick)(s|ed) me out", r"kicked out",
-    r"\bdown\b", r"\bdead\b", r"offline (since|for)", r"\b404\b", r"tim(es?|ed|ing) ?out", r"closes itself",
-    r"blank", r"empty page", r"nothing (happen(s|ed)|loads)", r"(does|hear) nothing", r"loading (forever|screen)",
+    r"not (able to )?log ?in", r"not w\w*k", r"(keeps?|kept) (closing|stopping)", r"shuts? down",
+    r"(goes|turns) (\w+ )?(black|white|blank)", r"stop(s|ped)? (work|respond|load)",
+    r"(code|otp|email|sms)\b.{0,15}\b(not|never|n't|nt) (com|receiv|arriv|sen)", r"cra?sh", r"brok", r"fail", r"error",
+    r"free?z", r"froze", r"stuck", r"\bhang", r"unresponsive", r"corrupt",
+    r"locked", r"suspended", r"denied", r"expired", r"invalid", r"(logg?|kick)(s|ed|ing)? me out", r"kicked out",
+    r"\bdown\b", r"\bdead\b", r"offline (since|for)", r"\b404\b", r"tim(es?|ed|ing) ?out", r"closes? itself",
+    r"blank", r"empty page", r"nothing (happen(s|ed)|loads)", r"(does|hear) nothing",
+    r"loading (forever|screen|spinner)",
     r"\bband\b", r"n(ahi|hi|i) (ho|chal|khul|kar|aa)", r"khul\w* (hi )?nahi", r"بند", r"ایرر", r"نہیں (ہو|کھل|کر)",
 ])
 
@@ -78,7 +85,7 @@ def priority(text, category, sentiment):
 
 # a product name is 1 to 4 words
 STOP_WORDS = one_of("""the an? and or it i we you so too until right now today please pls plz bro bug issue problem where
-    what when how some any""")
+    what when how some any hi hey hello yo dear sir madam bhai yaar im i'm ur such kindly""")
 WORD = rf"(?!{STOP_WORDS}\b)[\w'-]+"
 NAME = rf"((?:{WORD} ){{0,3}}?{WORD})"
 
@@ -151,6 +158,9 @@ def reply(category, level, sentiment, product):
 
     if category == "Bug Report" and level == "Low":
         about = f" about the {product}" if has_product else ""
+        if sentiment == "Negative":
+            return (f"We're sorry for the issue{about}. We've added it to our list of fixes. "
+                    "If you notice anything else, please tell us.")
         return (f"Thank you for letting us know{about}. We've added it to our list of fixes. "
                 "If you notice anything else, please tell us.")
 

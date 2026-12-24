@@ -16,6 +16,8 @@ GEMINI = "https://generativelanguage.googleapis.com/v1beta/openai/"
 
 
 def main(argv=None):
+    # some windows consoles can not print emoji or urdu
+    sys.stdout.reconfigure(errors="replace")
     parser = argparse.ArgumentParser(description="Turn customer messages into support tickets")
     parser.add_argument("input", nargs="?", default="data/sample_tickets.csv", help="CSV, JSON, JSONL or TXT file")
     parser.add_argument("--live", action="store_true", help="type messages and see the result")

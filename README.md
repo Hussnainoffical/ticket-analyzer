@@ -17,7 +17,7 @@ The result is saved in `output/results.csv`. You can also use your own CSV, JSON
 python main.py --live
 ```
 
-The program works without internet. If you want better answers and replies written by AI, get a [free Gemini key](https://aistudio.google.com/apikey), copy `.env.example` to `.env` and put the key there. If you have a key but want to use only the offline model, add `--local` to the command. Please don't use real customer messages with a free key, because Google can use that data. The sample result in `output/` was made with Gemini.
+The program works without a key and without internet, also in live mode. If you want better answers and replies written by AI, get a [free Gemini key](https://aistudio.google.com/apikey), copy `.env.example` to `.env` and put the key there. A free key has a daily limit, and when it is used up the program goes on with the offline model. If you have a key but want to use only the offline model, add `--local` to the command. Please don't use real customer messages with a free key, because Google can use that data. The sample result in `output/` was made with Gemini.
 
 ## How it works
 
@@ -29,14 +29,14 @@ If there is a Gemini key, `llm.py` also sends the messages to Gemini and uses it
 
 The offline model is a logistic regression with TF-IDF, made with scikit-learn. It is already trained and saved in `model/model.joblib`. You can train it again with `python train.py`.
 
-The training file `data/corpus.csv` has 16,361 messages. 8,448 of them were generated from sentence patterns and 2,612 are short, casual messages like "good product" or "app not opening bro". The other 5,301 are real messages from public datasets: [Banking77](https://github.com/PolyAI-LDN/task-specific-datasets), [Sentiment Labelled Sentences](https://archive.ics.uci.edu/dataset/331/sentiment+labelled+sentences) and [SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection), which are CC BY 4.0, and [CLINC150](https://github.com/clinc/oos-eval), which is CC BY 3.0. Only a part of each dataset is used, the labels were changed to fit this project, and adult spam was removed.
+The training file `data/corpus.csv` has 16,475 messages. 8,448 of them were generated from sentence patterns and 2,726 are short, casual messages like "good product" or "app not opening bro". The other 5,301 are real messages from public datasets: [Banking77](https://github.com/PolyAI-LDN/task-specific-datasets), [Sentiment Labelled Sentences](https://archive.ics.uci.edu/dataset/331/sentiment+labelled+sentences) and [SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection), which are CC BY 4.0, and [CLINC150](https://github.com/clinc/oos-eval), which is CC BY 3.0. Only a part of each dataset is used, the labels were changed to fit this project, and adult spam was removed.
 
 ## How good is it
 
 You can check the accuracy with `python evaluate.py`, and add `--llm` to check Gemini. It uses messages that were not used for training.
 
-On 132 normal messages, the offline model got 94% of the categories, 86% of the priorities, 96% of the sentiments and 66% of the product names right. With Gemini it was 98%, 88%, 96% and 91%.
+On 132 normal messages, the offline model got 94% of the categories, 86% of the priorities, 96% of the sentiments and 66% of the product names right. With Gemini it was 97%, 86%, 96% and 100%.
 
-I also tested 448 difficult messages. The offline model got 89% of the categories, 84% of the priorities, 93% of the sentiments and 62% of the product names right. With Gemini it was 98%, 89%, 99% and 86%. No real customer message was ignored in these tests.
+I also tested 448 difficult messages. The offline model got 89% of the categories, 84% of the priorities, 94% of the sentiments and 62% of the product names right. With Gemini it was 98%, 89%, 99% and 94%. No real customer message was ignored in these tests.
 
 The program is not perfect. The offline model understands English and some Urdu, but it often misses sarcasm and product names. Sometimes a spam or chat message still becomes a ticket.

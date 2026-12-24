@@ -1,4 +1,6 @@
-from analyzer.filters import clean, no_request
+import re
+
+from analyzer.filters import GREETINGS, clean, no_request
 from analyzer.rules import priority
 
 MAX_CHARS = 4000
@@ -24,7 +26,8 @@ def process(messages, model, llm=None):
             if "ignored_reason" in answer:
                 # gemini sometimes calls a short review small talk but a review has an opinion
                 has_opinion = answers[text].get("sentiment") in ("Positive", "Negative")
-                if answer["ignored_reason"] == "Small Talk" and has_opinion:
+                has_greeting = GREETINGS & set(re.findall(r"\w+", text.lower()))
+                if answer["ignored_reason"] == "Small Talk" and has_opinion and not has_greeting:
                     continue
             else:
                 # the same rules set the priority every time so similar messages get the same one

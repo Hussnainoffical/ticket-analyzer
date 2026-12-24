@@ -14,13 +14,17 @@ PROMPT = """You sort customer messages for a support team. You get a JSON list o
 with one object per message and the same id.
 
 category
-- Bug Report: an app, website or device does not work or behaves wrongly, or an account was hacked
+- Bug Report: an app, website or device does not work or behaves wrongly, also a payment page that crashes, or an
+  account was hacked
 - Feature Request: asks for something new or different
-- Billing Issue: charges, refunds, invoices, payments, subscriptions. If a bug also cost the customer money, choose this.
+- Billing Issue: charges, refunds, payments, subscriptions, or asking for an invoice. If a bug already took money from the
+  customer, choose this.
 - General Inquiry: any other question or feedback, including praise, reviews, complaints about food, clothes or
   service, high prices, delivery problems, and questions about sizes, colours, stock or returns
 - Spam: adverts, scams, phishing, sales pitches. A customer complaining about spam is not spam.
-- Small Talk: only a greeting, a thank you or chat that says nothing about a product or service.
+- Small Talk: only a greeting, a goodbye, good wishes, a plain thank you, a test message, or chat that says nothing
+  about a product or service.
+  A thank you or praise for something the company or its staff did is General Inquiry.
   Someone who asks for or needs a product, a service or a worker is a customer, so it is General Inquiry, not Spam.
   Any opinion or review is General Inquiry, even a very short one such as "good product" or "bad service".
 For Spam and Small Talk return only id and category. For the others return every field.
@@ -30,9 +34,12 @@ sentiment
 - Positive: praise, an enthusiastic request, or words like "not bad" and "nothing to complain about"
 - Neutral: a plain question or request
 
-product: the product or feature the message is about, 1 to 4 words. "Not specified" if none is named.
+product: the product, item or feature the message is about, 1 to 4 words. For a request it is the feature they ask for.
+"Not specified" if none is named. Don't make one up.
 
-suggested_reply: 2 or 3 short, polite sentences in the language of the message, about the customer's actual problem.
+suggested_reply: 2 or 3 short, polite sentences about the customer's actual problem.
+Use the same language and the same letters as the customer. If they write Urdu in English letters, reply that way too.
+If the customer is happy but also has a complaint, answer both. Don't tell them to contact support, they already did.
 Never promise a refund, a date or a fix, and never invent facts. You don't know how the product works, so don't
 explain where to click or answer a how-to question. Say that the support team will reply with the details.
 

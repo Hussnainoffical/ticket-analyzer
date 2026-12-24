@@ -5,7 +5,7 @@ import joblib
 from scipy.sparse import hstack
 
 from analyzer.filters import URL, no_request
-from analyzer.rules import ProductFinder, priority, reply
+from analyzer.rules import BLOCKED, DANGER, ProductFinder, priority, reply
 
 MODEL_FILE = Path(__file__).parent.parent / "model" / "model.joblib"
 
@@ -54,6 +54,9 @@ class LocalModel:
         return self.make_ticket(text, category, sentiment, priority(text, category, sentiment))
 
     def can_read(self, text):
+        # words like hacked and crash are enough even when the rest has typing mistakes
+        if DANGER.search(text) or BLOCKED.search(text):
+            return True
         # at least one third of the words must be known
         words = re.findall(r"[^\W\d_]+", simplify(text))
         known = [w for w in words if w in self.words.vocabulary_]
