@@ -47,6 +47,8 @@ class LocalModel:
 
         category = str(max(chances, key=chances.get))
         sentiment = str(self.sentiment_model.predict(features)[0])
+        if any(emoji in text for emoji in "😡😠🤬👎"):
+            sentiment = "Negative"
         if category == "Bug Report" and sentiment == "Positive":
             sentiment = "Negative"
         return self.make_ticket(text, category, sentiment, priority(text, category, sentiment))

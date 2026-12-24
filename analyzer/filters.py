@@ -5,18 +5,18 @@ import unicodedata
 URL = re.compile(r"(?:https?://|www\.)\S+|\b[\w-]+\.(?:com|net|org|io|co|pk)\b\S*")
 
 GREETINGS = set("""
-    hi hii hiya helo hello hy hey heyy yo sup wassup gm gn hmm dear greetings morning afternoon evening night day weekend hope wish wishing
+    hi hii hiya helo hello hy hey heyy yo sup wassup gm gn hmm dear greetings morning mrng afternoon evening night day weekend hope wish wishing
     thanks thank thankyou thx ty cheers bye goodbye welcome test testing
     year birthday holidays christmas xmas eid ramadan mubarak diwali easter jumma
-    salam aoa assalam asalam alaikum walaikum assalamualaikum hafiz shukriya namaste hola bonjour ciao
+    salam aoa assalam asalam alaikum walaikum assalamualaikum hafiz bakhair shukriya namaste hola bonjour ciao
     السلام علیکم وعلیکم شکریہ مبارک عید صبح شب بخیر
 """.split())
 
 FILLERS = set("""
     a an the to of and with so much many very lot i you your u it is are am how all this new
     ok okay good great nice lovely wonderful happy merry have having well fine doing going today finds message
-    team sir madam ma'am everyone everybody there guys folks friends family support whole week
-    o wa allah khuda bhai sab aap ap kaise hain hai ho آپ کیسے ہیں سب کو بہت جناب
+    team sir madam ma'am bro yaar buddy dude friend everyone everybody there guys folks friends family support whole week
+    o wa allah khuda shab subha bhai sab aap ap kaise hain hai ho آپ کیسے ہیں سب کو بہت جناب
 """.split())
 
 SHORT_ANSWERS = {"ok", "okay", "k", "yes", "no", "yeah"}

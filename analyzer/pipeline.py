@@ -1,4 +1,5 @@
 from analyzer.filters import clean, no_request
+from analyzer.rules import priority
 
 MAX_CHARS = 4000
 
@@ -8,17 +9,26 @@ def process(messages, model, llm=None):
 
     # the same message is checked only once
     answers = {}
-    for text in set(texts):
+    to_check = []
+    for text in dict.fromkeys(texts):
         reason = no_request(text)
-        answers[text] = {"ignored_reason": reason} if reason else {**model.analyze(text), "engine": "local"}
+        if reason:
+            answers[text] = {"ignored_reason": reason}
+        else:
+            answers[text] = {**model.analyze(text), "engine": "local"}
+            to_check.append(text)
 
     if llm:
         # if the llm fails the local answer stays so no ticket is lost
-        tickets = [t for t in dict.fromkeys(texts) if "ignored_reason" not in answers[t]]
-        for text, answer in llm.analyze(tickets).items():
-            # gemini sometimes calls a short review small talk but a review has an opinion
-            if answer.get("ignored_reason") == "Small Talk" and answers[text]["sentiment"] != "Neutral":
-                continue
+        for text, answer in llm.analyze(to_check).items():
+            if "ignored_reason" in answer:
+                # gemini sometimes calls a short review small talk but a review has an opinion
+                has_opinion = answers[text].get("sentiment") in ("Positive", "Negative")
+                if answer["ignored_reason"] == "Small Talk" and has_opinion:
+                    continue
+            else:
+                # the same rules set the priority every time so similar messages get the same one
+                answer["priority"] = priority(text, answer["category"], answer["sentiment"])
             answers[text] = {**answer, "engine": llm.model}
 
     return [make_row(message, answers[text]) for message, text in zip(messages, texts)]
